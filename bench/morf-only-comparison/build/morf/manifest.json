@@ -1,0 +1,211 @@
+{
+  "engine_sha256": "1c3cab98eff475abe5e96ff04859a36f101b5b452fee338e3febed5ae7beff31",
+  "ready": "READY 0 5",
+  "bye": "BYE 18 0",
+  "revision": "5cf04a4eb8623c578dd244ed2c54ea11a5ef0b1f",
+  "commands": [
+    {
+      "command": "runb /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/parser.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/workloads/scalar_vm.morf.txt /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar_vm.ir.i64",
+      "reply": "OK 25154 157",
+      "wall_ns": 16242912
+    },
+    {
+      "command": "runb /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/parser.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/workloads/scalar_native.morf.txt /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar_native.ir.i64",
+      "reply": "OK 114116 674",
+      "wall_ns": 53910460
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/analysis.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar_native.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/analysis.i64",
+      "reply": "OK 24997 1889",
+      "wall_ns": 14160003
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/lowering.sections.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/lowering.input.i64",
+      "reply": "OK 20634 2574",
+      "wall_ns": 11378499
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_lowering.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/lowering.input.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/lowering.i64",
+      "reply": "OK 206598 3902",
+      "wall_ns": 106602430
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/emitter.sections.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/emitter.input.i64",
+      "reply": "OK 30705 3820",
+      "wall_ns": 16262902
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_emitter.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/emitter.input.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/emitted.i64",
+      "reply": "OK 69472 6688",
+      "wall_ns": 38358010
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/elf.sections.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/elf.input.i64",
+      "reply": "OK 120845 15095",
+      "wall_ns": 64306636
+    },
+    {
+      "command": "runp /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/engine_elf.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/elf.input.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/scalar/scalar.elf",
+      "reply": "OK 2712226 544784",
+      "wall_ns": 1135066811
+    },
+    {
+      "command": "runb /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/parser.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/workloads/array_vm.morf.txt /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array_vm.ir.i64",
+      "reply": "OK 33629 212",
+      "wall_ns": 17048328
+    },
+    {
+      "command": "runb /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/parser.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/workloads/array_native.morf.txt /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array_native.ir.i64",
+      "reply": "OK 153844 902",
+      "wall_ns": 69745066
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/analysis.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array_native.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/analysis.i64",
+      "reply": "OK 33550 2537",
+      "wall_ns": 18071343
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/lowering.sections.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/lowering.input.i64",
+      "reply": "OK 27642 3450",
+      "wall_ns": 14734626
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_lowering.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/lowering.input.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/lowering.i64",
+      "reply": "OK 281958 5391",
+      "wall_ns": 139104851
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/emitter.sections.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/emitter.input.i64",
+      "reply": "OK 42489 5293",
+      "wall_ns": 22086314
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_emitter.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/emitter.input.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/emitted.i64",
+      "reply": "OK 96040 9226",
+      "wall_ns": 51617549
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/elf.sections.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/elf.input.i64",
+      "reply": "OK 153157 19134",
+      "wall_ns": 82030705
+    },
+    {
+      "command": "runp /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/engine_elf.ir.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/elf.input.i64 /workspace/scratch/fa61a6937fc3/morf/bench/morf-only-comparison/build/morf/array/array.elf",
+      "reply": "OK 2810829 548880",
+      "wall_ns": 1170685080
+    }
+  ],
+  "module_sha256": {
+    "parser": "6aaa4f443f83daaa96b009a1a65d4096d4f0ac88bd9424b53387f0e7a80de27e",
+    "analysis": "3a40d65beeeb421ebde6146bdd396a66d7eea1878467c466ac4710551e3c0b19",
+    "native_inputs": "e9903edc5eb19510ef3d983d586e119efeddca284e7341e2cb94ebb8f0eb1649",
+    "native_lowering": "b76b1178da325fc7e28a9aec255e821ba27595f0b77dda2c03572d66065f928e",
+    "native_emitter": "6b9409f57ce66c8ac83474b9cb068987edfaef8f127f32c76c1172728298a45d",
+    "engine_elf": "a9eb4fd788ec4ca9111a962bb59da7ee65005e9fc1ba018997007f89ba692a19",
+    "optimizer": "df97ceb7e21f0f4016c9a4bf077a649d811d462592ee3e96a83d65a0029e1ac5"
+  },
+  "workload_sha256": {
+    "array_native.morf.txt": "77a87a99f111ca0f372cda12c974e212e3c97636c942b6006e232062a201d7ee",
+    "array_vm.morf.txt": "d42adf34b4880a043cf2b05061aef318a42a1f5d8d63ee8097a8308c32b47b3b",
+    "scalar_native.morf.txt": "199f67a912fde646daa47e715d4aac61a4701c87c20e69c3d4021500d700b9fc",
+    "scalar_vm.morf.txt": "643a3783d2e41f1ba48c1b72b779c02f8b282c1704ff7f2d4889536844a06c37"
+  },
+  "files": {
+    "array/analysis.i64": {
+      "bytes": 20296,
+      "sha256": "4081d966a735c263caa828f8073fcca162a42c29c4092c879979e93e5e7dd2c9"
+    },
+    "array/array.elf": {
+      "bytes": 548880,
+      "sha256": "2d88e25abd6c26f197c63dc906c599d2c160e27cd96dfa4eb90d986b7c6cdde3"
+    },
+    "array/elf.input.i64": {
+      "bytes": 153072,
+      "sha256": "e61f1b889cd9137198c5097d8a8035bb9aa0b9c81b51aa9e52410d5f0c560b91"
+    },
+    "array/elf.sections.i64": {
+      "bytes": 159864,
+      "sha256": "bae3ec7796aaae4618fd9d2869013b638fa7d551d7c6f2c6b0d97e0b96d42644"
+    },
+    "array/emitted.i64": {
+      "bytes": 73808,
+      "sha256": "34bbb44c470dabc71e83ef67c842ba101150f0b9e5bd4b3d4b3fcedff0c79650"
+    },
+    "array/emitter.input.i64": {
+      "bytes": 42344,
+      "sha256": "349472a4346b53bdc0b1981b770926eae215b2cca610a81d45848510823c3ae7"
+    },
+    "array/emitter.sections.i64": {
+      "bytes": 43184,
+      "sha256": "c620704b3a738a5b820239e149fb871a33db51ba6942bb7fe0a3a5d27a18a57f"
+    },
+    "array/lowering.i64": {
+      "bytes": 43128,
+      "sha256": "80751a08f13fba7bc25006ba943cc9337edc8112b6093f99d36e55fc18fea08a"
+    },
+    "array/lowering.input.i64": {
+      "bytes": 27600,
+      "sha256": "c89b25aaf87d3d9fd8675c51332ced793f1c74440d8c9138f2d0946e73985dbd"
+    },
+    "array/lowering.sections.i64": {
+      "bytes": 27568,
+      "sha256": "3756d702d3bef557ef3e696693308a2079bf2b07edad81370f6e757d49baeb18"
+    },
+    "array_native.ir.i64": {
+      "bytes": 7216,
+      "sha256": "a2055ca153c68794b297349780e626f468c7f3b9dddb1e8eaa69bf5a0b6a87de"
+    },
+    "array_vm.ir.i64": {
+      "bytes": 1696,
+      "sha256": "4da39ac6d5a94ffafb457c292a03a3108986a1112fa461bf3f16e96aa4dc3231"
+    },
+    "scalar/analysis.i64": {
+      "bytes": 15112,
+      "sha256": "cd87d181284a02740ddd22f0d87d86680ccf20d247d3e287475d95b47618beb9"
+    },
+    "scalar/elf.input.i64": {
+      "bytes": 120760,
+      "sha256": "9397fd69b826d17faaabc90575c7922522c8a090c0f36332565c0c36acaa7670"
+    },
+    "scalar/elf.sections.i64": {
+      "bytes": 125824,
+      "sha256": "fc6eab662ecce47f4e59214e9862e1dbef9f99c5cfaf894254710aae847dfa8c"
+    },
+    "scalar/emitted.i64": {
+      "bytes": 53504,
+      "sha256": "77d6f26b7045ad11ff0fb729dc5674a8a6270c5ba72a18e905482bd57a15b827"
+    },
+    "scalar/emitter.input.i64": {
+      "bytes": 30560,
+      "sha256": "1d883e2efcf5435cd844a7a3b37d50457c009bf6a8fa3650dbfdf125347284c1"
+    },
+    "scalar/emitter.sections.i64": {
+      "bytes": 31272,
+      "sha256": "2db321b8c32ad74470cc168762838945f5edd1c215c5b0b29f326af6e769013d"
+    },
+    "scalar/lowering.i64": {
+      "bytes": 31216,
+      "sha256": "18ac4087d908f39f10829e52f5882c2bc508f7d448c4a90864c3a60ef5334072"
+    },
+    "scalar/lowering.input.i64": {
+      "bytes": 20592,
+      "sha256": "1fcc0a7cc134683aaeffdbfc8cf8910977668256c54b292427dfa34fdd51bdeb"
+    },
+    "scalar/lowering.sections.i64": {
+      "bytes": 20560,
+      "sha256": "ef062ce10440d728833da58f2b674c358d81352fbc177885115437786ef4e4c2"
+    },
+    "scalar/scalar.elf": {
+      "bytes": 544784,
+      "sha256": "d90d012f85da3e01f07704deea23a4d472cc5f781b85bc516345cf05becee8ce"
+    },
+    "scalar_native.ir.i64": {
+      "bytes": 5392,
+      "sha256": "3cd4825485b103e89247d908ce369326ec60d48df1000eae371fdf7cfbbc452e"
+    },
+    "scalar_vm.ir.i64": {
+      "bytes": 1256,
+      "sha256": "5ce2ff7f61f1f2b200f9fbac90730f6cba384cd1f907125292e37a16ce2f3e54"
+    }
+  }
+}

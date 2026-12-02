@@ -1,0 +1,5 @@
+activate selfhost/morf_only/modules/optimizer-evolved.ir.i64
+status
+run @active verification/morf-only/live-v3/control.ir.i64 verification/morf-only/primary/after.ir.i64
+status
+exit

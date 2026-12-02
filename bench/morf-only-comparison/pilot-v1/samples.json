@@ -1,0 +1,54 @@
+[
+  {
+    "engine": "morf_vm",
+    "kind": "scalar",
+    "n": 4096,
+    "seed": 17,
+    "checksum": 665423380,
+    "request_ns": 12493612,
+    "reply": "OK 24604 1",
+    "guest_instructions": 24604,
+    "baseline": {
+      "VmSize_bytes": 22134784,
+      "VmHWM_bytes": 348160,
+      "VmRSS_bytes": 348160,
+      "VmData_bytes": 16777216,
+      "VmExe_bytes": 5185536
+    },
+    "ready": "READY 0 7",
+    "bye": "BYE 1 0",
+    "VmSize_bytes": 22134784,
+    "VmHWM_bytes": 3833856,
+    "VmRSS_bytes": 3833856,
+    "VmData_bytes": 16777216,
+    "VmExe_bytes": 5185536,
+    "repetition": 0,
+    "warmup": false
+  },
+  {
+    "engine": "morf_vm",
+    "kind": "array",
+    "n": 4096,
+    "seed": 17,
+    "checksum": -139,
+    "request_ns": 28061917,
+    "reply": "OK 61474 1",
+    "guest_instructions": 61474,
+    "baseline": {
+      "VmSize_bytes": 22134784,
+      "VmHWM_bytes": 348160,
+      "VmRSS_bytes": 348160,
+      "VmData_bytes": 16777216,
+      "VmExe_bytes": 5185536
+    },
+    "ready": "READY 0 8",
+    "bye": "BYE 1 0",
+    "VmSize_bytes": 22134784,
+    "VmHWM_bytes": 3833856,
+    "VmRSS_bytes": 3833856,
+    "VmData_bytes": 16777216,
+    "VmExe_bytes": 5185536,
+    "repetition": 0,
+    "warmup": false
+  }
+]

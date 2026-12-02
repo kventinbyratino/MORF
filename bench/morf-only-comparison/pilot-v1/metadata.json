@@ -1,0 +1,47 @@
+{
+  "started_utc": "2026-12-01T19:17:54Z",
+  "user_timezone": "Asia/Yekaterinburg",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cpu_affinity": [
+    0
+  ],
+  "allowed_cpus_before_pin": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "engine_sha256": "1c3cab98eff475abe5e96ff04859a36f101b5b452fee338e3febed5ae7beff31",
+  "base_revision": "5cf04a4eb8623c578dd244ed2c54ea11a5ef0b1f",
+  "n": 4096,
+  "seeds": [
+    17
+  ],
+  "repetitions": 7,
+  "warmups": 2,
+  "vm_repetitions": 1,
+  "native_time_boundary": "CLOCK_MONOTONIC around allocation, algorithm and free; excludes input/output/startup/ACK",
+  "vm_time_boundary": "request write to OK in ready engine; includes load, validate, VM execution and output fsync; excludes startup",
+  "memory_boundary": "/proc/PID/status VmHWM after result, before native ACK or engine exit; whole process, not payload only",
+  "argv": [
+    "bench/morf-only-comparison/run.py",
+    "bench",
+    "--vm-only",
+    "--n",
+    "4096",
+    "--seeds",
+    "17",
+    "--vm-repetitions",
+    "1",
+    "--output",
+    "pilot-v1"
+  ],
+  "finished_utc": "2026-12-01T19:17:54Z",
+  "engine_unchanged": true
+}

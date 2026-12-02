@@ -1,0 +1,5 @@
+language	kernel	n	seed	checksum	output_bytes	exit
+c	scalar	8	1	854716505	16	0
+rust	scalar	8	1	854716505	16	0
+c	array	8	1	-3548	16	0
+rust	array	8	1	-3548	16	0

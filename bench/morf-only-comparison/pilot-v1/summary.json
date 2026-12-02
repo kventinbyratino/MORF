@@ -1,0 +1,44 @@
+[
+  {
+    "engine": "morf_vm",
+    "kind": "array",
+    "n": 4096,
+    "samples": 1,
+    "request_ns": {
+      "median": 28061917,
+      "min": 28061917,
+      "max": 28061917
+    },
+    "VmHWM_bytes": {
+      "median": 3833856,
+      "min": 3833856,
+      "max": 3833856
+    },
+    "VmRSS_bytes": {
+      "median": 3833856,
+      "min": 3833856,
+      "max": 3833856
+    }
+  },
+  {
+    "engine": "morf_vm",
+    "kind": "scalar",
+    "n": 4096,
+    "samples": 1,
+    "request_ns": {
+      "median": 12493612,
+      "min": 12493612,
+      "max": 12493612
+    },
+    "VmHWM_bytes": {
+      "median": 3833856,
+      "min": 3833856,
+      "max": 3833856
+    },
+    "VmRSS_bytes": {
+      "median": 3833856,
+      "min": 3833856,
+      "max": 3833856
+    }
+  }
+]

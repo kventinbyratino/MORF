@@ -1,0 +1,162 @@
+[
+  {
+    "engine": "c",
+    "kind": "array",
+    "seed": 17,
+    "samples": 7,
+    "kernel_ns_median": 4454576,
+    "peak_rss_bytes_median": 8781824
+  },
+  {
+    "engine": "c",
+    "kind": "array",
+    "seed": 257,
+    "samples": 7,
+    "kernel_ns_median": 4517481,
+    "peak_rss_bytes_median": 8781824
+  },
+  {
+    "engine": "c",
+    "kind": "array",
+    "seed": 65521,
+    "samples": 7,
+    "kernel_ns_median": 4485232,
+    "peak_rss_bytes_median": 8781824
+  },
+  {
+    "engine": "c",
+    "kind": "scalar",
+    "seed": 17,
+    "samples": 7,
+    "kernel_ns_median": 5337698,
+    "peak_rss_bytes_median": 552960
+  },
+  {
+    "engine": "c",
+    "kind": "scalar",
+    "seed": 257,
+    "samples": 7,
+    "kernel_ns_median": 5126349,
+    "peak_rss_bytes_median": 557056
+  },
+  {
+    "engine": "c",
+    "kind": "scalar",
+    "seed": 65521,
+    "samples": 7,
+    "kernel_ns_median": 5325480,
+    "peak_rss_bytes_median": 552960
+  },
+  {
+    "engine": "morf_native",
+    "kind": "array",
+    "seed": 17,
+    "samples": 7,
+    "kernel_ns_median": 12669138,
+    "peak_rss_bytes_median": 8388608
+  },
+  {
+    "engine": "morf_native",
+    "kind": "array",
+    "seed": 257,
+    "samples": 7,
+    "kernel_ns_median": 12449596,
+    "peak_rss_bytes_median": 8388608
+  },
+  {
+    "engine": "morf_native",
+    "kind": "array",
+    "seed": 65521,
+    "samples": 7,
+    "kernel_ns_median": 12454113,
+    "peak_rss_bytes_median": 8388608
+  },
+  {
+    "engine": "morf_native",
+    "kind": "scalar",
+    "seed": 17,
+    "samples": 7,
+    "kernel_ns_median": 5877313,
+    "peak_rss_bytes_median": 106496
+  },
+  {
+    "engine": "morf_native",
+    "kind": "scalar",
+    "seed": 257,
+    "samples": 7,
+    "kernel_ns_median": 5946788,
+    "peak_rss_bytes_median": 106496
+  },
+  {
+    "engine": "morf_native",
+    "kind": "scalar",
+    "seed": 65521,
+    "samples": 7,
+    "kernel_ns_median": 6030174,
+    "peak_rss_bytes_median": 106496
+  },
+  {
+    "engine": "morf_vm",
+    "kind": "array",
+    "seed": 17,
+    "samples": 3,
+    "request_ns_median": 7132205037,
+    "peak_rss_bytes_median": 11988992
+  },
+  {
+    "engine": "morf_vm",
+    "kind": "scalar",
+    "seed": 17,
+    "samples": 3,
+    "request_ns_median": 2538382258,
+    "peak_rss_bytes_median": 3833856
+  },
+  {
+    "engine": "rust",
+    "kind": "array",
+    "seed": 17,
+    "samples": 7,
+    "kernel_ns_median": 3714919,
+    "peak_rss_bytes_median": 9469952
+  },
+  {
+    "engine": "rust",
+    "kind": "array",
+    "seed": 257,
+    "samples": 7,
+    "kernel_ns_median": 4035993,
+    "peak_rss_bytes_median": 9474048
+  },
+  {
+    "engine": "rust",
+    "kind": "array",
+    "seed": 65521,
+    "samples": 7,
+    "kernel_ns_median": 3861930,
+    "peak_rss_bytes_median": 9474048
+  },
+  {
+    "engine": "rust",
+    "kind": "scalar",
+    "seed": 17,
+    "samples": 7,
+    "kernel_ns_median": 4451070,
+    "peak_rss_bytes_median": 1085440
+  },
+  {
+    "engine": "rust",
+    "kind": "scalar",
+    "seed": 257,
+    "samples": 7,
+    "kernel_ns_median": 4443658,
+    "peak_rss_bytes_median": 1089536
+  },
+  {
+    "engine": "rust",
+    "kind": "scalar",
+    "seed": 65521,
+    "samples": 7,
+    "kernel_ns_median": 4480675,
+    "peak_rss_bytes_median": 1093632
+  }
+]

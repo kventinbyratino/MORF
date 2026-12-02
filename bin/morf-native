@@ -1,0 +1,76 @@
+#!/usr/bin/env bash
+# Explicit standalone native compilation. Bash frames files only; MORF performs
+# all parsing, planning, validation, lowering, emission and executable writing.
+set -euo pipefail
+
+usage() {
+    printf '%s\n' 'Usage: morf-native compile SOURCE.morf.txt NEW_OUTPUT_DIRECTORY [speed|none]'
+    printf '%s\n' 'The default is speed. The result is NEW_OUTPUT_DIRECTORY/program.elf.'
+    printf '%s\n' 'Compilation creates an executable; it does not execute the source program.'
+}
+
+if [[ ${1:-} == --help || ${1:-} == -h ]]; then usage; exit 0; fi
+if (( $# < 3 || $# > 4 )) || [[ ${1:-} != compile ]]; then usage >&2; exit 2; fi
+
+morf_cli_root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd -P)
+morf_cli_source=$2
+morf_cli_output=$3
+morf_cli_mode=${4:-speed}
+case "$morf_cli_mode" in speed|none) ;; *) usage >&2; exit 2 ;; esac
+[[ -f $morf_cli_source && ! -L $morf_cli_source ]] || {
+    printf 'source must be a regular non-symlink file: %s\n' "$morf_cli_source" >&2
+    exit 2
+}
+morf_cli_source=$(realpath -- "$morf_cli_source")
+morf_cli_output=$(realpath -m -- "$morf_cli_output")
+morf_cli_modules=$morf_cli_root/selfhost/morf_only/modules
+source "$morf_cli_root/selfhost/morf_only/native_compile_commands.sh"
+
+morf_cli_pid=
+morf_cli_read=
+morf_cli_write=
+cleanup() {
+    local morf_exit=$?
+    trap - EXIT
+    if [[ -n $morf_cli_pid ]] && kill -0 "$morf_cli_pid" 2>/dev/null; then
+        kill "$morf_cli_pid" 2>/dev/null || true
+        wait "$morf_cli_pid" 2>/dev/null || true
+    fi
+    exit "$morf_exit"
+}
+trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+
+coproc MORF_NATIVE_SESSION { exec "$morf_cli_root/bin/morf-engine"; }
+morf_cli_pid=$MORF_NATIVE_SESSION_PID
+exec {morf_cli_read}<&"${MORF_NATIVE_SESSION[0]}"
+exec {morf_cli_write}>&"${MORF_NATIVE_SESSION[1]}"
+IFS= read -r -t 10 -u "$morf_cli_read" morf_cli_ready || {
+    printf '%s\n' 'MORF engine did not become ready' >&2
+    exit 1
+}
+[[ $morf_cli_ready == 'READY 0 '* ]] || {
+    printf 'unexpected engine startup: %s\n' "$morf_cli_ready" >&2
+    exit 1
+}
+
+morf_command_ok() {
+    local morf_cli_command=$1
+    printf '%s\n' "$morf_cli_command" >&"$morf_cli_write" || return 1
+    IFS= read -r -t 120 -u "$morf_cli_read" MORF_REPLY || {
+        printf 'MORF compiler stage timed out or closed: %s\n' "$morf_cli_command" >&2
+        return 1
+    }
+    [[ $MORF_REPLY == 'OK '* ]] || {
+        printf 'MORF compiler rejected stage: %s\n%s\n' "$morf_cli_command" "$MORF_REPLY" >&2
+        return 1
+    }
+}
+
+morf_compile_native "$morf_cli_source" "$morf_cli_output" "$morf_cli_modules" "$morf_cli_mode"
+printf 'exit\n' >&"$morf_cli_write"
+IFS= read -r -t 10 -u "$morf_cli_read" morf_cli_bye
+[[ $morf_cli_bye == 'BYE '* ]]
+wait "$morf_cli_pid"
+morf_cli_pid=

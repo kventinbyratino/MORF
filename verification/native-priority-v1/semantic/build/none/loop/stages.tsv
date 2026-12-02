@@ -1,0 +1,9 @@
+stage	engine_reply
+parser	OK 13926 91
+analysis	OK 2991 233
+lowering_envelope	OK 2733 335
+native_lowering	OK 24267 433
+emitter_envelope	OK 3182 379
+native_emitter	OK 7093 708
+elf_envelope	OK 45010 5615
+elf_packager_and_writer	OK 2468377 532496

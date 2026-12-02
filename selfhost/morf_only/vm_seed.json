@@ -1,0 +1,11 @@
+{
+  "schema": "morf.vm-authoring-seed.v1",
+  "source": "../live_engine/vm.morf.txt",
+  "source_sha256": "57ace5cc5b75598ceff8f3208d1297249916c7fa00ba1133d4d2c8b6a93b2779",
+  "register_count": 570,
+  "instruction_count": 6854,
+  "ir_words": 27990,
+  "seed": "vm.ir.i64",
+  "seed_json": "vm.ir.json",
+  "provenance": "Explicit initial IR data mechanically transcribed from the existing authoritative MORF source; not an operational parser/compiler. Before production, canonical MORF parser must independently reproduce exactly these bytes."
+}

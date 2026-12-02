@@ -1,0 +1,16 @@
+morf 3
+reg r0 i64[]
+reg r1 i64
+reg r2 i64
+reg r3 i64
+reg r4 i64
+reg r5 i64
+reg r6 i64
+reg r7 i64
+0: const.i64 r3 537919488
+1: memory.load64 r4 r3
+2: const.i64 r5 8
+3: add r3 r3 r5
+4: memory.load64 r6 r3
+5: rem r7 r4 r6
+6: halt r7

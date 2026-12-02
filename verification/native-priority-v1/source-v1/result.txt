@@ -1,0 +1,7 @@
+PASS
+canonical_sources_parsed=15
+exact_byte_comparisons=16
+autonomous_cycles=0
+parser=canonical MORF; decoder=MORF; linker=MORF
+shell_role=command transport, size envelope, file concatenation, cmp and hashes
+scope=bootstrap source identity and required native pipeline; no general suite

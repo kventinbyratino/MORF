@@ -1,0 +1,104 @@
+{
+  "schema": "morf.native_priority.measurement.v1",
+  "started_utc": "2026-12-02T05:26:57Z",
+  "user_timezone": "Asia/Yekaterinburg",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cpu_affinity": [
+    0
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "candidate_label": "morf-standalone-speed-mode1",
+  "baseline_label": "retained standalone mode 0 ELF from original source 5cf04a4e",
+  "n": 1048576,
+  "seeds": [
+    17,
+    257,
+    65521
+  ],
+  "repetitions": 7,
+  "warmups": 2,
+  "immutable_hashes": {
+    "bin/morf-engine": "1c3cab98eff475abe5e96ff04859a36f101b5b452fee338e3febed5ae7beff31",
+    "bench/morf-only-comparison/run.py": "52e9e572ac5c4b0bb013909222061526a17693e6dfcbbb474037e27f4967cc2b",
+    "bench/morf-only-comparison/refs/reference.c": "2c0fb05dba5e84912f4996c906fa66d007a1d5144490d12234988c6996ed75d4",
+    "bench/morf-only-comparison/refs/reference.rs": "e272f4f0e8c12ad5c359b77e437fe2e9b9094bb794a66056e9ebfc92abf80b75",
+    "bench/morf-only-comparison/build/c": "18eaed3ceaa0bb9d5aa76f13ef8502a60095bebdf0ca7aed2248b597e6a3d040",
+    "bench/morf-only-comparison/build/rust": "a8ab2e4df28d8e80056a9c252932f16bc2c1085deaafe8ad5f3b087cf9d78f15",
+    "bench/morf-only-comparison/build/morf/scalar/scalar.elf": "d90d012f85da3e01f07704deea23a4d472cc5f781b85bc516345cf05becee8ce",
+    "bench/morf-only-comparison/build/morf/array/array.elf": "2d88e25abd6c26f197c63dc906c599d2c160e27cd96dfa4eb90d986b7c6cdde3",
+    "bench/morf-only-comparison/workloads/array_native.morf.txt": "77a87a99f111ca0f372cda12c974e212e3c97636c942b6006e232062a201d7ee",
+    "bench/morf-only-comparison/workloads/array_vm.morf.txt": "d42adf34b4880a043cf2b05061aef318a42a1f5d8d63ee8097a8308c32b47b3b",
+    "bench/morf-only-comparison/workloads/scalar_native.morf.txt": "199f67a912fde646daa47e715d4aac61a4701c87c20e69c3d4021500d700b9fc",
+    "bench/morf-only-comparison/workloads/scalar_vm.morf.txt": "643a3783d2e41f1ba48c1b72b779c02f8b282c1704ff7f2d4889536844a06c37"
+  },
+  "binaries": {
+    "baseline": {
+      "scalar": {
+        "path": "bench/morf-only-comparison/build/morf/scalar/scalar.elf",
+        "sha256": "d90d012f85da3e01f07704deea23a4d472cc5f781b85bc516345cf05becee8ce",
+        "bytes": 544784
+      },
+      "array": {
+        "path": "bench/morf-only-comparison/build/morf/array/array.elf",
+        "sha256": "2d88e25abd6c26f197c63dc906c599d2c160e27cd96dfa4eb90d986b7c6cdde3",
+        "bytes": 548880
+      }
+    },
+    "candidate": {
+      "scalar": {
+        "path": "verification/native-priority-v1/build/scalar-speed/program.elf",
+        "sha256": "b19b7749fab05d034be4d6257afd83da8aca05a46cfd33a5ad523ba4f68f60ca",
+        "bytes": 548880
+      },
+      "array": {
+        "path": "verification/native-priority-v1/build/array-speed/program.elf",
+        "sha256": "89e5707f66d7ff13832516cf79a7a3a664eaf87f02691a831e4a3c7830141db3",
+        "bytes": 557072
+      }
+    },
+    "rust": {
+      "scalar": {
+        "path": "bench/morf-only-comparison/build/rust",
+        "sha256": "a8ab2e4df28d8e80056a9c252932f16bc2c1085deaafe8ad5f3b087cf9d78f15",
+        "bytes": 3680792
+      },
+      "array": {
+        "path": "bench/morf-only-comparison/build/rust",
+        "sha256": "a8ab2e4df28d8e80056a9c252932f16bc2c1085deaafe8ad5f3b087cf9d78f15",
+        "bytes": 3680792
+      }
+    },
+    "c": {
+      "scalar": {
+        "path": "bench/morf-only-comparison/build/c",
+        "sha256": "18eaed3ceaa0bb9d5aa76f13ef8502a60095bebdf0ca7aed2248b597e6a3d040",
+        "bytes": 16592
+      },
+      "array": {
+        "path": "bench/morf-only-comparison/build/c",
+        "sha256": "18eaed3ceaa0bb9d5aa76f13ef8502a60095bebdf0ca7aed2248b597e6a3d040",
+        "bytes": 16592
+      }
+    }
+  },
+  "protocol_sha256": "3dc91a2336befa4b0782a3844fc6ddd75ef2cf6dd330a6f246d02c087644cddc",
+  "driver_sha256": "1bb24f3b86310245ddea6730d1a7ee69772e82bef2e97a35effb846f2b33994b",
+  "working_revision": "e4374a56c9772fb510317e2442544cc3d645eaad",
+  "argv": [
+    "bench/native-priority-v1/measure.py",
+    "--candidate-scalar",
+    "verification/native-priority-v1/build/scalar-speed/program.elf",
+    "--candidate-array",
+    "verification/native-priority-v1/build/array-speed/program.elf",
+    "--candidate-label",
+    "morf-standalone-speed-mode1",
+    "--output",
+    "verification/native-priority-v1/performance-v1"
+  ],
+  "kernel_time_boundary": "internal CLOCK_MONOTONIC around allocation/kernel/free",
+  "memory_boundary": "child process VmHWM after result, before ACK; whole-process RSS",
+  "seed_for_interleaving": 20261202,
+  "finished_utc": "2026-12-02T05:26:59Z",
+  "all_checksums_passed": true,
+  "immutable_artifacts_unchanged": true
+}

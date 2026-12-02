@@ -1,0 +1,6 @@
+morf 3
+reg r0 i64[]
+reg r1 i64
+reg r2 i64
+0: const.i64 r1 23
+1: halt r1

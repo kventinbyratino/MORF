@@ -1,0 +1,996 @@
+{
+  "summary": [
+    {
+      "engine": "baseline",
+      "kind": "array",
+      "kernel_ns": {
+        "median": 11576791,
+        "min": 10676335,
+        "max": 16191605,
+        "samples": 21
+      },
+      "spawn_to_output_ns": {
+        "median": 11829713,
+        "min": 10895213,
+        "max": 16410676,
+        "samples": 21
+      },
+      "VmHWM_bytes": {
+        "median": 8388608,
+        "min": 8388608,
+        "max": 8388608,
+        "samples": 21
+      },
+      "VmRSS_bytes": {
+        "median": 110592,
+        "min": 106496,
+        "max": 114688,
+        "samples": 21
+      }
+    },
+    {
+      "engine": "baseline",
+      "kind": "scalar",
+      "kernel_ns": {
+        "median": 8496706,
+        "min": 8135155,
+        "max": 10129152,
+        "samples": 21
+      },
+      "spawn_to_output_ns": {
+        "median": 8845894,
+        "min": 8365073,
+        "max": 10627661,
+        "samples": 21
+      },
+      "VmHWM_bytes": {
+        "median": 106496,
+        "min": 102400,
+        "max": 110592,
+        "samples": 21
+      },
+      "VmRSS_bytes": {
+        "median": 106496,
+        "min": 102400,
+        "max": 110592,
+        "samples": 21
+      }
+    },
+    {
+      "engine": "c",
+      "kind": "array",
+      "kernel_ns": {
+        "median": 3651803,
+        "min": 3369208,
+        "max": 4500558,
+        "samples": 21
+      },
+      "spawn_to_output_ns": {
+        "median": 4584786,
+        "min": 4200620,
+        "max": 5614607,
+        "samples": 21
+      },
+      "VmHWM_bytes": {
+        "median": 8781824,
+        "min": 8781824,
+        "max": 8781824,
+        "samples": 21
+      },
+      "VmRSS_bytes": {
+        "median": 565248,
+        "min": 561152,
+        "max": 565248,
+        "samples": 21
+      }
+    },
+    {
+      "engine": "c",
+      "kind": "scalar",
+      "kernel_ns": {
+        "median": 5015501,
+        "min": 4698578,
+        "max": 7468926,
+        "samples": 21
+      },
+      "spawn_to_output_ns": {
+        "median": 5992881,
+        "min": 5479589,
+        "max": 8510973,
+        "samples": 21
+      },
+      "VmHWM_bytes": {
+        "median": 552960,
+        "min": 552960,
+        "max": 557056,
+        "samples": 21
+      },
+      "VmRSS_bytes": {
+        "median": 552960,
+        "min": 552960,
+        "max": 557056,
+        "samples": 21
+      }
+    },
+    {
+      "engine": "candidate",
+      "kind": "array",
+      "kernel_ns": {
+        "median": 9099149,
+        "min": 8733984,
+        "max": 13713948,
+        "samples": 21
+      },
+      "spawn_to_output_ns": {
+        "median": 9381486,
+        "min": 8979576,
+        "max": 13962422,
+        "samples": 21
+      },
+      "VmHWM_bytes": {
+        "median": 8388608,
+        "min": 8388608,
+        "max": 8388608,
+        "samples": 21
+      },
+      "VmRSS_bytes": {
+        "median": 118784,
+        "min": 114688,
+        "max": 122880,
+        "samples": 21
+      }
+    },
+    {
+      "engine": "candidate",
+      "kind": "scalar",
+      "kernel_ns": {
+        "median": 8665996,
+        "min": 8228445,
+        "max": 13524574,
+        "samples": 21
+      },
+      "spawn_to_output_ns": {
+        "median": 8920821,
+        "min": 8446355,
+        "max": 13759162,
+        "samples": 21
+      },
+      "VmHWM_bytes": {
+        "median": 110592,
+        "min": 106496,
+        "max": 114688,
+        "samples": 21
+      },
+      "VmRSS_bytes": {
+        "median": 110592,
+        "min": 106496,
+        "max": 114688,
+        "samples": 21
+      }
+    },
+    {
+      "engine": "rust",
+      "kind": "array",
+      "kernel_ns": {
+        "median": 3564711,
+        "min": 3297859,
+        "max": 4475785,
+        "samples": 21
+      },
+      "spawn_to_output_ns": {
+        "median": 4725016,
+        "min": 4367627,
+        "max": 5764932,
+        "samples": 21
+      },
+      "VmHWM_bytes": {
+        "median": 9322496,
+        "min": 9322496,
+        "max": 9502720,
+        "samples": 21
+      },
+      "VmRSS_bytes": {
+        "median": 1036288,
+        "min": 1011712,
+        "max": 1126400,
+        "samples": 21
+      }
+    },
+    {
+      "engine": "rust",
+      "kind": "scalar",
+      "kernel_ns": {
+        "median": 4486694,
+        "min": 4080732,
+        "max": 5207176,
+        "samples": 21
+      },
+      "spawn_to_output_ns": {
+        "median": 5574092,
+        "min": 5113137,
+        "max": 6649114,
+        "samples": 21
+      },
+      "VmHWM_bytes": {
+        "median": 1105920,
+        "min": 995328,
+        "max": 1122304,
+        "samples": 21
+      },
+      "VmRSS_bytes": {
+        "median": 1105920,
+        "min": 995328,
+        "max": 1122304,
+        "samples": 21
+      }
+    }
+  ],
+  "per_seed": [
+    {
+      "engine": "baseline",
+      "kind": "array",
+      "seed": 17,
+      "kernel_ns": {
+        "median": 11190984,
+        "min": 10700052,
+        "max": 13212804,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 11437263,
+        "min": 10914344,
+        "max": 13470805,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 8388608,
+        "min": 8388608,
+        "max": 8388608,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 110592,
+        "min": 110592,
+        "max": 110592,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "baseline",
+      "kind": "array",
+      "seed": 257,
+      "kernel_ns": {
+        "median": 11422682,
+        "min": 10676335,
+        "max": 12699659,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 11797859,
+        "min": 10895213,
+        "max": 12998641,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 8388608,
+        "min": 8388608,
+        "max": 8388608,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 110592,
+        "min": 106496,
+        "max": 110592,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "baseline",
+      "kind": "array",
+      "seed": 65521,
+      "kernel_ns": {
+        "median": 12062258,
+        "min": 11266417,
+        "max": 16191605,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 12414973,
+        "min": 11533284,
+        "max": 16410676,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 8388608,
+        "min": 8388608,
+        "max": 8388608,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 110592,
+        "min": 106496,
+        "max": 114688,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "baseline",
+      "kind": "scalar",
+      "seed": 17,
+      "kernel_ns": {
+        "median": 8588076,
+        "min": 8194373,
+        "max": 10129152,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 9114717,
+        "min": 8407368,
+        "max": 10627661,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 106496,
+        "min": 102400,
+        "max": 106496,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 106496,
+        "min": 102400,
+        "max": 106496,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "baseline",
+      "kind": "scalar",
+      "seed": 257,
+      "kernel_ns": {
+        "median": 8496706,
+        "min": 8135155,
+        "max": 9748882,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 8845894,
+        "min": 8365073,
+        "max": 10112191,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 106496,
+        "min": 102400,
+        "max": 110592,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 106496,
+        "min": 102400,
+        "max": 110592,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "baseline",
+      "kind": "scalar",
+      "seed": 65521,
+      "kernel_ns": {
+        "median": 8492951,
+        "min": 8298209,
+        "max": 9112272,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 8807396,
+        "min": 8535455,
+        "max": 9441702,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 106496,
+        "min": 102400,
+        "max": 110592,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 106496,
+        "min": 102400,
+        "max": 110592,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "c",
+      "kind": "array",
+      "seed": 17,
+      "kernel_ns": {
+        "median": 3627135,
+        "min": 3369208,
+        "max": 4435891,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 4709411,
+        "min": 4200620,
+        "max": 5277673,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 8781824,
+        "min": 8781824,
+        "max": 8781824,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 565248,
+        "min": 561152,
+        "max": 565248,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "c",
+      "kind": "array",
+      "seed": 257,
+      "kernel_ns": {
+        "median": 3651803,
+        "min": 3392573,
+        "max": 3921452,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 4469111,
+        "min": 4234938,
+        "max": 5182037,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 8781824,
+        "min": 8781824,
+        "max": 8781824,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 565248,
+        "min": 561152,
+        "max": 565248,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "c",
+      "kind": "array",
+      "seed": 65521,
+      "kernel_ns": {
+        "median": 4000654,
+        "min": 3471790,
+        "max": 4500558,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 4766149,
+        "min": 4260867,
+        "max": 5614607,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 8781824,
+        "min": 8781824,
+        "max": 8781824,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 561152,
+        "min": 561152,
+        "max": 565248,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "c",
+      "kind": "scalar",
+      "seed": 17,
+      "kernel_ns": {
+        "median": 5118724,
+        "min": 4722960,
+        "max": 7468926,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 6196121,
+        "min": 5655292,
+        "max": 8510973,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 552960,
+        "min": 552960,
+        "max": 557056,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 552960,
+        "min": 552960,
+        "max": 557056,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "c",
+      "kind": "scalar",
+      "seed": 257,
+      "kernel_ns": {
+        "median": 4980526,
+        "min": 4761999,
+        "max": 5570042,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 5913971,
+        "min": 5690612,
+        "max": 6908649,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 552960,
+        "min": 552960,
+        "max": 557056,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 552960,
+        "min": 552960,
+        "max": 557056,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "c",
+      "kind": "scalar",
+      "seed": 65521,
+      "kernel_ns": {
+        "median": 5004392,
+        "min": 4698578,
+        "max": 5596409,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 5788347,
+        "min": 5479589,
+        "max": 6958762,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 557056,
+        "min": 552960,
+        "max": 557056,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 557056,
+        "min": 552960,
+        "max": 557056,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "candidate",
+      "kind": "array",
+      "seed": 17,
+      "kernel_ns": {
+        "median": 8910156,
+        "min": 8739293,
+        "max": 13713948,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 9187522,
+        "min": 8990036,
+        "max": 13962422,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 8388608,
+        "min": 8388608,
+        "max": 8388608,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 118784,
+        "min": 114688,
+        "max": 122880,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "candidate",
+      "kind": "array",
+      "seed": 257,
+      "kernel_ns": {
+        "median": 9099149,
+        "min": 8813520,
+        "max": 10261744,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 9445363,
+        "min": 9036165,
+        "max": 10629222,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 8388608,
+        "min": 8388608,
+        "max": 8388608,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 118784,
+        "min": 114688,
+        "max": 122880,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "candidate",
+      "kind": "array",
+      "seed": 65521,
+      "kernel_ns": {
+        "median": 9176789,
+        "min": 8733984,
+        "max": 10231820,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 9507388,
+        "min": 8979576,
+        "max": 10455316,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 8388608,
+        "min": 8388608,
+        "max": 8388608,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 118784,
+        "min": 114688,
+        "max": 118784,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "candidate",
+      "kind": "scalar",
+      "seed": 17,
+      "kernel_ns": {
+        "median": 8717358,
+        "min": 8351068,
+        "max": 9776710,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 8963743,
+        "min": 8644283,
+        "max": 10308216,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 110592,
+        "min": 106496,
+        "max": 114688,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 110592,
+        "min": 106496,
+        "max": 114688,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "candidate",
+      "kind": "scalar",
+      "seed": 257,
+      "kernel_ns": {
+        "median": 8428838,
+        "min": 8285494,
+        "max": 13524574,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 8689227,
+        "min": 8575012,
+        "max": 13759162,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 110592,
+        "min": 106496,
+        "max": 114688,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 110592,
+        "min": 106496,
+        "max": 114688,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "candidate",
+      "kind": "scalar",
+      "seed": 65521,
+      "kernel_ns": {
+        "median": 8665996,
+        "min": 8228445,
+        "max": 11480252,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 8920821,
+        "min": 8446355,
+        "max": 11725611,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 110592,
+        "min": 106496,
+        "max": 114688,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 110592,
+        "min": 106496,
+        "max": 114688,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "rust",
+      "kind": "array",
+      "seed": 17,
+      "kernel_ns": {
+        "median": 3802894,
+        "min": 3464011,
+        "max": 4475785,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 5066926,
+        "min": 4623228,
+        "max": 5764932,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 9322496,
+        "min": 9322496,
+        "max": 9498624,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 1032192,
+        "min": 1015808,
+        "max": 1114112,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "rust",
+      "kind": "array",
+      "seed": 257,
+      "kernel_ns": {
+        "median": 3487405,
+        "min": 3328313,
+        "max": 4307164,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 4712659,
+        "min": 4403430,
+        "max": 5726668,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 9494528,
+        "min": 9322496,
+        "max": 9502720,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 1118208,
+        "min": 1032192,
+        "max": 1126400,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "rust",
+      "kind": "array",
+      "seed": 65521,
+      "kernel_ns": {
+        "median": 3401239,
+        "min": 3297859,
+        "max": 3791402,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 4534774,
+        "min": 4367627,
+        "max": 4846509,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 9322496,
+        "min": 9322496,
+        "max": 9502720,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 1036288,
+        "min": 1011712,
+        "max": 1122304,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "rust",
+      "kind": "scalar",
+      "seed": 17,
+      "kernel_ns": {
+        "median": 4347658,
+        "min": 4104026,
+        "max": 5207176,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 5565055,
+        "min": 5286756,
+        "max": 6649114,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 1110016,
+        "min": 1019904,
+        "max": 1118208,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 1110016,
+        "min": 1019904,
+        "max": 1118208,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "rust",
+      "kind": "scalar",
+      "seed": 257,
+      "kernel_ns": {
+        "median": 4537299,
+        "min": 4174421,
+        "max": 4701221,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 5644622,
+        "min": 5490717,
+        "max": 5936023,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 1101824,
+        "min": 995328,
+        "max": 1122304,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 1101824,
+        "min": 995328,
+        "max": 1122304,
+        "samples": 7
+      }
+    },
+    {
+      "engine": "rust",
+      "kind": "scalar",
+      "seed": 65521,
+      "kernel_ns": {
+        "median": 4399118,
+        "min": 4080732,
+        "max": 4694481,
+        "samples": 7
+      },
+      "spawn_to_output_ns": {
+        "median": 5453543,
+        "min": 5113137,
+        "max": 6172699,
+        "samples": 7
+      },
+      "VmHWM_bytes": {
+        "median": 1101824,
+        "min": 1007616,
+        "max": 1122304,
+        "samples": 7
+      },
+      "VmRSS_bytes": {
+        "median": 1101824,
+        "min": 1007616,
+        "max": 1122304,
+        "samples": 7
+      }
+    }
+  ],
+  "gate": {
+    "geometric_mean_speedup": 1.124053614936753,
+    "minimum_speedup": 1.05,
+    "maximum_allowed_case_time_ratio": 1.05,
+    "no_case_above_regression_limit": true,
+    "performance_gate_passed": true,
+    "semantic_gate": "separately required; see verification/native-priority-v1/semantic",
+    "comparisons": [
+      {
+        "kind": "scalar",
+        "seed": 17,
+        "baseline_over_candidate": 0.9851695892264606,
+        "candidate_over_baseline": 1.0150536627761562,
+        "candidate_over_rust": 2.005069856000633,
+        "candidate_over_c": 1.703033412233205,
+        "baseline_peak_rss_bytes": 106496,
+        "candidate_peak_rss_bytes": 110592
+      },
+      {
+        "kind": "scalar",
+        "seed": 257,
+        "baseline_over_candidate": 1.0080518809354266,
+        "candidate_over_baseline": 0.9920124339950094,
+        "candidate_over_rust": 1.857677442020021,
+        "candidate_over_c": 1.692358999832548,
+        "baseline_peak_rss_bytes": 106496,
+        "candidate_peak_rss_bytes": 110592
+      },
+      {
+        "kind": "scalar",
+        "seed": 65521,
+        "baseline_over_candidate": 0.9800317239934105,
+        "candidate_over_baseline": 1.0203751322714567,
+        "candidate_over_rust": 1.969939428767312,
+        "candidate_over_c": 1.7316780939622636,
+        "baseline_peak_rss_bytes": 106496,
+        "candidate_peak_rss_bytes": 110592
+      },
+      {
+        "kind": "array",
+        "seed": 17,
+        "baseline_over_candidate": 1.2559807033681565,
+        "candidate_over_baseline": 0.7961905762710411,
+        "candidate_over_rust": 2.3429935201980387,
+        "candidate_over_c": 2.4565272591177334,
+        "baseline_peak_rss_bytes": 8388608,
+        "candidate_peak_rss_bytes": 8388608
+      },
+      {
+        "kind": "array",
+        "seed": 257,
+        "baseline_over_candidate": 1.2553571768085126,
+        "candidate_over_baseline": 0.7965860382001355,
+        "candidate_over_rust": 2.6091460555914785,
+        "candidate_over_c": 2.4916867092775816,
+        "baseline_peak_rss_bytes": 8388608,
+        "candidate_peak_rss_bytes": 8388608
+      },
+      {
+        "kind": "array",
+        "seed": 65521,
+        "baseline_over_candidate": 1.31443122425502,
+        "candidate_over_baseline": 0.7607853355482862,
+        "candidate_over_rust": 2.6980723789183885,
+        "candidate_over_c": 2.2938222100686536,
+        "baseline_peak_rss_bytes": 8388608,
+        "candidate_peak_rss_bytes": 8388608
+      }
+    ]
+  }
+}

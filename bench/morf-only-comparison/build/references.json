@@ -1,0 +1,91 @@
+{
+  "schema": "morf.comparison.references.v1",
+  "cwd": "/workspace/scratch/fa61a6937fc3/morf",
+  "target": "Linux x86-64",
+  "c": {
+    "compiler": "/usr/bin/gcc",
+    "compiler_realpath": "/usr/bin/x86_64-linux-gnu-gcc-14",
+    "compiler_version": "gcc (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "compiler_sha256": "a23ecab8ff08f09ad8c80602c2c5df7f49e09c25905cb8975902e101bf72635f",
+    "command": [
+      "/usr/bin/gcc",
+      "-O3",
+      "-march=native",
+      "-fno-lto",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "bench/morf-only-comparison/refs/reference.c",
+      "-o",
+      "bench/morf-only-comparison/build/c"
+    ],
+    "exit": 0,
+    "source": "refs/reference.c",
+    "source_sha256": "2c0fb05dba5e84912f4996c906fa66d007a1d5144490d12234988c6996ed75d4",
+    "binary": "build/c",
+    "binary_sha256": "18eaed3ceaa0bb9d5aa76f13ef8502a60095bebdf0ca7aed2248b597e6a3d040",
+    "binary_bytes": 16592
+  },
+  "rust": {
+    "compiler": "/workspace/scratch/c15d3ee1908a/audit-env/rustup/toolchains/1.88.0-x86_64-unknown-linux-gnu/bin/rustc",
+    "compiler_version": "rustc 1.88.0 (6b00bc388 2025-06-23)\nbinary: rustc\ncommit-hash: 6b00bc3880198600130e1cf62b8f8a93494488cc\ncommit-date: 2025-06-23\nhost: x86_64-unknown-linux-gnu\nrelease: 1.88.0\nLLVM version: 20.1.5",
+    "compiler_sha256": "ac3e92e45fe15c789939deedf7614f4f9578cc9609cb9ead39c9b1808a316c5b",
+    "command": [
+      "/workspace/scratch/c15d3ee1908a/audit-env/rustup/toolchains/1.88.0-x86_64-unknown-linux-gnu/bin/rustc",
+      "--edition=2021",
+      "-C",
+      "opt-level=3",
+      "-C",
+      "target-cpu=native",
+      "-C",
+      "codegen-units=1",
+      "-C",
+      "overflow-checks=no",
+      "-C",
+      "panic=abort",
+      "-C",
+      "lto=off",
+      "bench/morf-only-comparison/refs/reference.rs",
+      "-o",
+      "bench/morf-only-comparison/build/rust"
+    ],
+    "exit": 0,
+    "source": "refs/reference.rs",
+    "source_sha256": "e272f4f0e8c12ad5c359b77e437fe2e9b9094bb794a66056e9ebfc92abf80b75",
+    "binary": "build/rust",
+    "binary_sha256": "a8ab2e4df28d8e80056a9c252932f16bc2c1085deaafe8ad5f3b087cf9d78f15",
+    "binary_bytes": 3680792
+  },
+  "protocol": {
+    "argv": [
+      "scalar",
+      "array"
+    ],
+    "input": "16 bytes little-endian [n,seed]",
+    "output": "16 bytes little-endian [signed checksum,elapsed_ns]",
+    "ack": "read exactly one additional stdin byte after publishing stdout, then exit 0",
+    "n_min": 0,
+    "n_max": 1048576,
+    "seed_min": 1,
+    "seed_max": 65535
+  },
+  "measurement_boundary": "CLOCK_MONOTONIC around allocation/kernel/deallocation; input/output excluded",
+  "array_implementation": "anonymous private mmap; separate noinline fill and sum; munmap; no volatile; n=0 skips mmap",
+  "arithmetic": "all declared-domain intermediates and sums fit signed i64",
+  "binary_sizes": "as built; no strip step requested or applied",
+  "functional_smoke": {
+    "n": 8,
+    "seed": 1,
+    "scalar_checksum": 854716505,
+    "array_checksum": -3548,
+    "languages": [
+      "c",
+      "rust"
+    ],
+    "output_bytes": 16,
+    "exit": 0,
+    "results": "build/smoke.tsv",
+    "benchmark": false
+  }
+}

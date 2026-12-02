@@ -1,0 +1,104 @@
+{
+  "schema": "morf.native_priority.result.v1",
+  "date_local": "2026-12-02",
+  "timezone": "Asia/Yekaterinburg",
+  "native_implementation": "complete",
+  "native_semantic_gate": "passed",
+  "native_performance_gate": {
+    "geometric_mean_speedup": 1.124053614936753,
+    "minimum_speedup": 1.05,
+    "maximum_allowed_case_time_ratio": 1.05,
+    "no_case_above_regression_limit": true,
+    "performance_gate_passed": true,
+    "semantic_gate": "separately required; see verification/native-priority-v1/semantic",
+    "comparisons": [
+      {
+        "kind": "scalar",
+        "seed": 17,
+        "baseline_over_candidate": 0.9851695892264606,
+        "candidate_over_baseline": 1.0150536627761562,
+        "candidate_over_rust": 2.005069856000633,
+        "candidate_over_c": 1.703033412233205,
+        "baseline_peak_rss_bytes": 106496,
+        "candidate_peak_rss_bytes": 110592
+      },
+      {
+        "kind": "scalar",
+        "seed": 257,
+        "baseline_over_candidate": 1.0080518809354266,
+        "candidate_over_baseline": 0.9920124339950094,
+        "candidate_over_rust": 1.857677442020021,
+        "candidate_over_c": 1.692358999832548,
+        "baseline_peak_rss_bytes": 106496,
+        "candidate_peak_rss_bytes": 110592
+      },
+      {
+        "kind": "scalar",
+        "seed": 65521,
+        "baseline_over_candidate": 0.9800317239934105,
+        "candidate_over_baseline": 1.0203751322714567,
+        "candidate_over_rust": 1.969939428767312,
+        "candidate_over_c": 1.7316780939622636,
+        "baseline_peak_rss_bytes": 106496,
+        "candidate_peak_rss_bytes": 110592
+      },
+      {
+        "kind": "array",
+        "seed": 17,
+        "baseline_over_candidate": 1.2559807033681565,
+        "candidate_over_baseline": 0.7961905762710411,
+        "candidate_over_rust": 2.3429935201980387,
+        "candidate_over_c": 2.4565272591177334,
+        "baseline_peak_rss_bytes": 8388608,
+        "candidate_peak_rss_bytes": 8388608
+      },
+      {
+        "kind": "array",
+        "seed": 257,
+        "baseline_over_candidate": 1.2553571768085126,
+        "candidate_over_baseline": 0.7965860382001355,
+        "candidate_over_rust": 2.6091460555914785,
+        "candidate_over_c": 2.4916867092775816,
+        "baseline_peak_rss_bytes": 8388608,
+        "candidate_peak_rss_bytes": 8388608
+      },
+      {
+        "kind": "array",
+        "seed": 65521,
+        "baseline_over_candidate": 1.31443122425502,
+        "candidate_over_baseline": 0.7607853355482862,
+        "candidate_over_rust": 2.6980723789183885,
+        "candidate_over_c": 2.2938222100686536,
+        "baseline_peak_rss_bytes": 8388608,
+        "candidate_peak_rss_bytes": 8388608
+      }
+    ]
+  },
+  "source_verification": {
+    "canonical_sources": 15,
+    "exact_byte_comparisons": 16,
+    "status": "passed"
+  },
+  "negative_guards": {
+    "rejected": 20,
+    "expected": 20,
+    "status": "passed"
+  },
+  "cli_default": {
+    "mode": "speed",
+    "expected_exit_status": 23,
+    "observed_exit_status": 23,
+    "status": "passed"
+  },
+  "new_evolution_cycles": 0,
+  "wide_language_speed_goal": "open",
+  "scope": "Existing standalone mode 0 -> existing speed mode 1; two immutable workloads, three seeds. No new backend algorithm; no claim of global Rust/C superiority.",
+  "evidence": {
+    "performance": "performance-v1/results.json",
+    "semantic": "semantic/results-v1.json",
+    "source": "source-v1/result.txt",
+    "cli": "cli-default-v1/smoke-result.json",
+    "report": "../../docs/NATIVE_PRIORITY_V1_RESULTS.md"
+  },
+  "implementation_commit": "bbaf80c952a5f9e214d5b2a0274356ef6c80d9ba"
+}

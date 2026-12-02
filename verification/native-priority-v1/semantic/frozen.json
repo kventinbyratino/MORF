@@ -1,0 +1,80 @@
+{
+  "schema": "morf.native_priority.semantic.frozen.v1",
+  "created_utc": "2026-12-02T05:15:00.635321+00:00",
+  "original_source_revision": "5cf04a4eb8623c578dd244ed2c54ea11a5ef0b1f",
+  "restored_git_revision": "e4374a56c9772fb510317e2442544cc3d645eaad",
+  "files": {
+    "bin/morf-engine": {
+      "bytes": 5709840,
+      "sha256": "1c3cab98eff475abe5e96ff04859a36f101b5b452fee338e3febed5ae7beff31"
+    },
+    "bench/morf-only-comparison/run.py": {
+      "bytes": 14307,
+      "sha256": "52e9e572ac5c4b0bb013909222061526a17693e6dfcbbb474037e27f4967cc2b"
+    },
+    "bench/morf-only-comparison/refs/reference.c": {
+      "bytes": 4637,
+      "sha256": "2c0fb05dba5e84912f4996c906fa66d007a1d5144490d12234988c6996ed75d4"
+    },
+    "bench/morf-only-comparison/refs/reference.rs": {
+      "bytes": 4328,
+      "sha256": "e272f4f0e8c12ad5c359b77e437fe2e9b9094bb794a66056e9ebfc92abf80b75"
+    },
+    "bench/morf-only-comparison/build/c": {
+      "bytes": 16592,
+      "sha256": "18eaed3ceaa0bb9d5aa76f13ef8502a60095bebdf0ca7aed2248b597e6a3d040"
+    },
+    "bench/morf-only-comparison/build/rust": {
+      "bytes": 3680792,
+      "sha256": "a8ab2e4df28d8e80056a9c252932f16bc2c1085deaafe8ad5f3b087cf9d78f15"
+    },
+    "bench/morf-only-comparison/build/morf/scalar/scalar.elf": {
+      "bytes": 544784,
+      "sha256": "d90d012f85da3e01f07704deea23a4d472cc5f781b85bc516345cf05becee8ce"
+    },
+    "bench/morf-only-comparison/build/morf/array/array.elf": {
+      "bytes": 548880,
+      "sha256": "2d88e25abd6c26f197c63dc906c599d2c160e27cd96dfa4eb90d986b7c6cdde3"
+    },
+    "bench/morf-only-comparison/workloads/array_native.morf.txt": {
+      "bytes": 5152,
+      "sha256": "77a87a99f111ca0f372cda12c974e212e3c97636c942b6006e232062a201d7ee"
+    },
+    "bench/morf-only-comparison/workloads/array_vm.morf.txt": {
+      "bytes": 1127,
+      "sha256": "d42adf34b4880a043cf2b05061aef318a42a1f5d8d63ee8097a8308c32b47b3b"
+    },
+    "bench/morf-only-comparison/workloads/scalar_native.morf.txt": {
+      "bytes": 3814,
+      "sha256": "199f67a912fde646daa47e715d4aac61a4701c87c20e69c3d4021500d700b9fc"
+    },
+    "bench/morf-only-comparison/workloads/scalar_vm.morf.txt": {
+      "bytes": 848,
+      "sha256": "643a3783d2e41f1ba48c1b72b779c02f8b282c1704ff7f2d4889536844a06c37"
+    },
+    "selfhost/morf_only/modules/parser.ir.i64": {
+      "bytes": 69816,
+      "sha256": "6aaa4f443f83daaa96b009a1a65d4096d4f0ac88bd9424b53387f0e7a80de27e"
+    },
+    "selfhost/morf_only/modules/analysis.ir.i64": {
+      "bytes": 59664,
+      "sha256": "3a40d65beeeb421ebde6146bdd396a66d7eea1878467c466ac4710551e3c0b19"
+    },
+    "selfhost/morf_only/modules/native_inputs.ir.i64": {
+      "bytes": 12648,
+      "sha256": "e9903edc5eb19510ef3d983d586e119efeddca284e7341e2cb94ebb8f0eb1649"
+    },
+    "selfhost/morf_only/modules/native_lowering.ir.i64": {
+      "bytes": 451240,
+      "sha256": "b76b1178da325fc7e28a9aec255e821ba27595f0b77dda2c03572d66065f928e"
+    },
+    "selfhost/morf_only/modules/native_emitter.ir.i64": {
+      "bytes": 390496,
+      "sha256": "6b9409f57ce66c8ac83474b9cb068987edfaef8f127f32c76c1172728298a45d"
+    },
+    "selfhost/morf_only/modules/engine_elf.ir.i64": {
+      "bytes": 76840,
+      "sha256": "a9eb4fd788ec4ca9111a962bb59da7ee65005e9fc1ba018997007f89ba692a19"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+morf 2
+reg r0 i64
+reg r1 i64
+reg r2 i64
+reg r3 i64
+0: const.i64 r0 123
+1: const.i64 r1 -19
+2: add r2 r0 r1
+3: const.i64 r3 0
+4: add r2 r2 r3
+5: halt r2

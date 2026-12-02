@@ -1,0 +1,200 @@
+morf 3
+reg r0 i64[]
+reg r1 i64
+reg r2 i64
+reg r3 i64
+reg r4 i64
+reg r5 i64
+reg r6 i64
+reg r7 i64
+reg r8 i64
+reg r9 i64
+reg r10 i64
+reg r11 i64
+reg r12 i64
+reg r13 i64
+reg r14 i64
+reg r15 i64
+reg r16 i64
+reg r17 i64
+reg r18 i64
+reg r19 i64
+reg r20 i64
+reg r21 i64
+reg r22 i64
+reg r23 i64
+reg r24 i64
+reg r25 i64
+reg r26 i64
+reg r27 i64
+reg r28 i64
+reg r29 i64
+reg r30 i64
+reg r31 i64
+reg r32 i64
+reg r33 i64
+reg r34 i64
+reg r35 bool
+reg r36 i64
+reg r37 i64
+reg r38 i64
+reg r39 i64
+reg r40 i64
+reg r41 i64
+0: const.i64 r3 0
+1: copy r4 r1
+2: const.i64 r10 537919488
+3: const.i64 r11 537919520
+4: const.i64 r12 537919552
+5: const.i64 r13 537919568
+6: const.i64 r27 8
+7: const.i64 r28 1
+8: const.i64 r29 16
+9: const.i64 r30 1048576
+10: const.i64 r31 65535
+11: const.i64 r32 -4
+12: const.i64 r33 228
+13: const.i64 r34 1000000000
+14: const.i64 r37 4096
+15: const.i64 r38 24
+16: const.i64 r39 32
+17: const.i64 r40 40
+18: const.i64 r41 2
+19: const.i64 r19 48271
+20: const.i64 r20 2147483647
+21: memory.store64 r4 r3
+22: add r5 r4 r38
+23: memory.store64 r5 r3
+24: add r5 r4 r39
+25: memory.store64 r5 r3
+26: add r5 r4 r40
+27: memory.store64 r5 r3
+28: copy r8 r10
+29: copy r9 r29
+30: copy r36 r3
+31: add r36 r36 r28
+32: le r35 r36 r37
+33: branch r35 34 148
+34: add r5 r4 r27
+35: memory.store64 r5 r8
+36: add r5 r4 r29
+37: memory.store64 r5 r9
+38: syscall6 r7 r3 r0
+39: eq r35 r7 r32
+40: branch r35 31 41
+41: gt r35 r7 r3
+42: branch r35 43 148
+43: le r35 r7 r9
+44: branch r35 45 148
+45: add r8 r8 r7
+46: sub r9 r9 r7
+47: gt r35 r9 r3
+48: branch r35 31 49
+49: memory.load64 r14 r10
+50: add r5 r10 r27
+51: memory.load64 r15 r5
+52: ge r35 r14 r3
+53: branch r35 54 148
+54: le r35 r14 r30
+55: branch r35 56 148
+56: ge r35 r15 r28
+57: branch r35 58 148
+58: le r35 r15 r31
+59: branch r35 60 148
+60: memory.store64 r4 r28
+61: add r5 r4 r27
+62: memory.store64 r5 r12
+63: add r5 r4 r29
+64: memory.store64 r5 r3
+65: syscall6 r7 r33 r0
+66: eq r35 r7 r3
+67: branch r35 68 148
+68: copy r16 r15
+69: copy r17 r3
+70: copy r18 r3
+71: jump 149
+72: memory.store64 r4 r28
+73: add r5 r4 r27
+74: memory.store64 r5 r13
+75: add r5 r4 r29
+76: memory.store64 r5 r3
+77: add r5 r4 r38
+78: memory.store64 r5 r3
+79: add r5 r4 r39
+80: memory.store64 r5 r3
+81: add r5 r4 r40
+82: memory.store64 r5 r3
+83: syscall6 r7 r33 r0
+84: eq r35 r7 r3
+85: branch r35 86 148
+86: memory.load64 r21 r12
+87: add r5 r12 r27
+88: memory.load64 r22 r5
+89: memory.load64 r23 r13
+90: add r5 r13 r27
+91: memory.load64 r24 r5
+92: ge r35 r22 r3
+93: branch r35 94 148
+94: lt r35 r22 r34
+95: branch r35 96 148
+96: ge r35 r24 r3
+97: branch r35 98 148
+98: lt r35 r24 r34
+99: branch r35 100 148
+100: sub r25 r23 r21
+101: ge r35 r25 r3
+102: branch r35 103 148
+103: mul r25 r25 r34
+104: sub r26 r24 r22
+105: add r25 r25 r26
+106: ge r35 r25 r3
+107: branch r35 108 148
+108: memory.store64 r11 r18
+109: add r5 r11 r27
+110: memory.store64 r5 r25
+111: memory.store64 r4 r28
+112: copy r8 r11
+113: copy r9 r29
+114: copy r36 r3
+115: add r36 r36 r28
+116: le r35 r36 r37
+117: branch r35 118 148
+118: add r5 r4 r27
+119: memory.store64 r5 r8
+120: add r5 r4 r29
+121: memory.store64 r5 r9
+122: syscall6 r7 r28 r0
+123: eq r35 r7 r32
+124: branch r35 115 125
+125: gt r35 r7 r3
+126: branch r35 127 148
+127: le r35 r7 r9
+128: branch r35 129 148
+129: add r8 r8 r7
+130: sub r9 r9 r7
+131: gt r35 r9 r3
+132: branch r35 115 133
+133: memory.store64 r4 r3
+134: add r5 r4 r27
+135: memory.store64 r5 r10
+136: add r5 r4 r29
+137: memory.store64 r5 r28
+138: copy r36 r3
+139: add r36 r36 r28
+140: le r35 r36 r37
+141: branch r35 142 148
+142: syscall6 r7 r3 r0
+143: eq r35 r7 r32
+144: branch r35 139 145
+145: eq r35 r7 r28
+146: branch r35 147 148
+147: halt r3
+148: halt r41
+149: lt r35 r17 r14
+150: branch r35 151 155
+151: mul r16 r16 r19
+152: rem r16 r16 r20
+153: add r17 r17 r28
+154: jump 149
+155: copy r18 r16
+156: jump 72

@@ -1,0 +1,9 @@
+{
+  "schema": "morf.native_cli_smoke.v1",
+  "mode": "default speed",
+  "exit_status": 23,
+  "expected_exit_status": 23,
+  "stdout_bytes": 0,
+  "stderr_bytes": 0,
+  "pass": true
+}

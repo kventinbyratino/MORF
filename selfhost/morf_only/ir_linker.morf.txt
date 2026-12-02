@@ -1,0 +1,660 @@
+morf 3
+reg r0 i64[]
+reg r1 i64[]
+reg r2 i64
+reg r3 i64
+reg r4 i64
+reg r5 i64
+reg r6 i64
+reg r7 i64
+reg r8 i64
+reg r9 i64
+reg r10 i64
+reg r11 i64
+reg r12 i64
+reg r13 i64
+reg r14 i64
+reg r15 i64
+reg r16 i64
+reg r17 i64
+reg r18 i64
+reg r19 i64
+reg r20 i64
+reg r21 i64
+reg r22 i64
+reg r23 i64
+reg r24 i64
+reg r25 i64
+reg r26 i64
+reg r27 i64
+reg r28 i64
+reg r29 i64
+reg r30 i64
+reg r31 i64
+reg r32 i64
+reg r33 i64
+reg r34 i64
+reg r35 i64
+reg r36 i64
+reg r37 i64
+reg r38 i64
+reg r39 i64
+reg r40 i64
+reg r41 i64
+reg r42 i64
+reg r43 i64
+reg r44 i64
+reg r45 i64
+reg r46 i64
+reg r47 bool
+reg r48 bool
+reg r49 i64[]
+reg r50 i64[]
+reg r51 i64[]
+reg r52 i64[]
+reg r53 i64[]
+reg r54 i64[]
+reg r55 i64[]
+reg r56 i64[]
+reg r57 i64[]
+reg r58 i64[]
+reg r59 i64
+reg r60 i64
+reg r61 i64
+reg r62 i64
+reg r63 i64
+reg r64 i64
+reg r65 i64
+reg r66 i64
+reg r67 i64
+reg r68 i64
+reg r69 i64
+reg r70 i64
+reg r71 i64
+reg r72 i64
+reg r73 i64
+reg r74 i64
+reg r75 i64
+reg r76 i64
+reg r77 i64
+reg r78 i64
+reg r79 i64
+reg r80 i64
+reg r81 i64
+reg r82 i64
+reg r83 i64
+reg r84 i64
+reg r85 i64
+reg r86 i64
+reg r87 i64
+reg r88 i64
+0: const.i64 r59 0
+1: const.i64 r60 6
+2: const.i64 r61 1297044112
+3: const.i64 r62 1
+4: const.i64 r63 2
+5: const.i64 r64 3
+6: const.i64 r65 32
+7: const.i64 r66 4
+8: const.i64 r67 36
+9: const.i64 r68 1297044038
+10: const.i64 r69 4096
+11: const.i64 r70 100000
+12: const.i64 r71 31
+13: const.i64 r72 27
+14: const.i64 r73 8
+15: const.i64 r74 537395200
+16: const.i64 r75 28
+17: const.i64 r76 19
+18: const.i64 r77 38
+19: const.i64 r78 30
+20: const.i64 r79 29
+21: const.i64 r80 26
+22: const.i64 r81 20
+23: const.i64 r82 9
+24: const.i64 r83 18
+25: const.i64 r84 21
+26: const.i64 r85 22
+27: const.i64 r86 35
+28: const.i64 r87 10
+29: const.i64 r88 111
+30: copy r2 r59
+31: copy r3 r59
+32: array.len r4 r0
+33: ge r47 r4 r60
+34: branch r47 35 567
+35: array.get r32 r0 r59
+36: eq r47 r32 r61
+37: branch r47 38 567
+38: array.get r32 r0 r62
+39: eq r47 r32 r62
+40: branch r47 41 567
+41: array.get r5 r0 r63
+42: ge r47 r5 r63
+43: branch r47 44 567
+44: le r47 r5 r64
+45: branch r47 46 567
+46: array.get r32 r0 r64
+47: eq r47 r32 r65
+48: branch r47 49 567
+49: array.new r49 r5
+50: array.new r50 r5
+51: array.new r51 r5
+52: array.new r52 r5
+53: array.new r53 r5
+54: array.new r54 r5
+55: array.new r55 r5
+56: add r6 r5 r66
+57: copy r18 r59
+58: copy r11 r59
+59: copy r12 r65
+60: lt r47 r18 r5
+61: branch r47 62 105
+62: add r15 r18 r66
+63: array.get r8 r0 r15
+64: ge r47 r8 r67
+65: branch r47 66 567
+66: add r42 r6 r8
+67: le r47 r42 r4
+68: branch r47 69 567
+69: array.set r49 r18 r6
+70: array.set r50 r18 r8
+71: array.set r53 r18 r11
+72: array.set r54 r18 r12
+73: array.get r32 r0 r6
+74: eq r47 r32 r68
+75: branch r47 76 567
+76: add r31 r6 r62
+77: array.get r32 r0 r31
+78: eq r47 r32 r64
+79: branch r47 80 567
+80: add r31 r6 r63
+81: array.get r9 r0 r31
+82: add r31 r6 r64
+83: array.get r10 r0 r31
+84: ge r47 r9 r65
+85: branch r47 86 567
+86: le r47 r9 r69
+87: branch r47 88 567
+88: ge r47 r10 r62
+89: branch r47 90 567
+90: le r47 r10 r70
+91: branch r47 92 567
+92: mul r30 r10 r66
+93: add r30 r30 r9
+94: add r30 r30 r66
+95: eq r47 r30 r8
+96: branch r47 97 567
+97: array.set r51 r18 r9
+98: array.set r52 r18 r10
+99: add r11 r11 r10
+100: sub r30 r9 r65
+101: add r12 r12 r30
+102: copy r6 r42
+103: add r18 r18 r62
+104: jump 60
+105: eq r47 r6 r4
+106: branch r47 107 567
+107: le r47 r11 r70
+108: branch r47 109 567
+109: add r12 r12 r63
+110: le r47 r12 r69
+111: branch r47 112 567
+112: sub r44 r12 r63
+113: sub r45 r12 r62
+114: array.new r56 r11
+115: array.new r57 r11
+116: array.new r58 r11
+117: copy r34 r59
+118: copy r35 r59
+119: copy r13 r63
+120: copy r18 r59
+121: lt r47 r18 r5
+122: branch r47 123 166
+123: array.get r19 r49 r18
+124: array.get r9 r51 r18
+125: array.get r10 r52 r18
+126: array.get r21 r53 r18
+127: array.set r55 r18 r13
+128: add r20 r19 r9
+129: add r20 r20 r66
+130: copy r14 r59
+131: lt r47 r14 r10
+132: branch r47 133 164
+133: add r15 r21 r14
+134: array.set r56 r15 r13
+135: mul r15 r14 r66
+136: add r15 r15 r20
+137: array.get r26 r0 r15
+138: add r31 r15 r62
+139: array.get r27 r0 r31
+140: eq r47 r26 r59
+141: branch r47 142 161
+142: eq r47 r27 r71
+143: branch r47 144 151
+144: ne r47 r18 r62
+145: branch r47 146 567
+146: add r30 r13 r63
+147: array.set r57 r34 r30
+148: add r34 r34 r62
+149: add r13 r13 r62
+150: jump 161
+151: eq r47 r27 r72
+152: branch r47 153 161
+153: eq r47 r18 r59
+154: branch r47 155 567
+155: eq r47 r5 r64
+156: branch r47 157 567
+157: add r30 r13 r63
+158: array.set r58 r35 r30
+159: add r35 r35 r62
+160: add r13 r13 r62
+161: add r13 r13 r62
+162: add r14 r14 r62
+163: jump 131
+164: add r18 r18 r62
+165: jump 121
+166: copy r36 r13
+167: mul r30 r34 r64
+168: add r13 r13 r30
+169: add r13 r13 r63
+170: copy r37 r13
+171: mul r30 r35 r64
+172: add r13 r13 r30
+173: add r13 r13 r63
+174: le r47 r13 r70
+175: branch r47 176 567
+176: mul r43 r13 r66
+177: add r43 r43 r12
+178: add r43 r43 r66
+179: array.new r1 r43
+180: array.set r1 r59 r68
+181: array.set r1 r62 r64
+182: array.set r1 r63 r12
+183: array.set r1 r64 r13
+184: array.set r1 r66 r63
+185: copy r18 r59
+186: lt r47 r18 r5
+187: branch r47 188 219
+188: array.get r19 r49 r18
+189: array.get r9 r51 r18
+190: array.get r22 r54 r18
+191: copy r16 r59
+192: lt r47 r16 r9
+193: branch r47 194 217
+194: add r15 r19 r16
+195: add r31 r15 r66
+196: array.get r32 r0 r31
+197: eq r47 r16 r59
+198: branch r47 199 202
+199: eq r47 r32 r63
+200: branch r47 201 567
+201: jump 215
+202: ge r47 r32 r59
+203: branch r47 204 567
+204: le r47 r32 r62
+205: branch r47 206 567
+206: lt r47 r16 r65
+207: branch r47 208 211
+208: eq r47 r32 r59
+209: branch r47 210 567
+210: jump 215
+211: sub r15 r16 r65
+212: add r15 r15 r22
+213: add r15 r15 r66
+214: array.set r1 r15 r32
+215: add r16 r16 r62
+216: jump 192
+217: add r18 r18 r62
+218: jump 186
+219: add r15 r45 r66
+220: array.set r1 r15 r62
+221: add r25 r12 r66
+222: copy r24 r59
+223: array.get r30 r54 r62
+224: sub r30 r30 r62
+225: mul r30 r30 r73
+226: add r30 r30 r74
+227: array.set r1 r25 r62
+228: add r25 r25 r62
+229: array.set r1 r25 r75
+230: add r25 r25 r62
+231: array.set r1 r25 r30
+232: add r25 r25 r62
+233: array.set r1 r25 r59
+234: add r25 r25 r62
+235: add r24 r24 r62
+236: array.get r30 r55 r59
+237: array.set r1 r25 r76
+238: add r25 r25 r62
+239: array.set r1 r25 r30
+240: add r25 r25 r62
+241: array.set r1 r25 r59
+242: add r25 r25 r62
+243: array.set r1 r25 r59
+244: add r25 r25 r62
+245: add r24 r24 r62
+246: copy r18 r59
+247: copy r34 r59
+248: copy r35 r59
+249: lt r47 r18 r5
+250: branch r47 251 450
+251: array.get r19 r49 r18
+252: array.get r9 r51 r18
+253: array.get r22 r54 r18
+254: array.get r10 r52 r18
+255: array.get r21 r53 r18
+256: add r20 r19 r9
+257: add r20 r20 r66
+258: copy r14 r59
+259: lt r47 r14 r10
+260: branch r47 261 448
+261: mul r15 r14 r66
+262: add r15 r15 r20
+263: array.get r26 r0 r15
+264: add r31 r15 r62
+265: array.get r27 r0 r31
+266: add r31 r15 r63
+267: array.get r28 r0 r31
+268: add r31 r15 r64
+269: array.get r29 r0 r31
+270: ge r47 r26 r59
+271: branch r47 272 567
+272: le r47 r26 r77
+273: branch r47 274 567
+274: eq r47 r26 r59
+275: branch r47 276 359
+276: eq r47 r27 r71
+277: branch r47 293 278
+278: eq r47 r27 r78
+279: branch r47 314 280
+280: eq r47 r27 r72
+281: branch r47 326 282
+282: eq r47 r27 r79
+283: branch r47 347 284
+284: ge r47 r27 r59
+285: branch r47 286 567
+286: lt r47 r27 r9
+287: branch r47 288 567
+288: lt r47 r27 r65
+289: branch r47 292 290
+290: sub r27 r27 r65
+291: add r27 r27 r22
+292: jump 437
+293: add r34 r34 r62
+294: array.set r1 r25 r62
+295: add r25 r25 r62
+296: array.set r1 r25 r78
+297: add r25 r25 r62
+298: array.set r1 r25 r34
+299: add r25 r25 r62
+300: array.set r1 r25 r59
+301: add r25 r25 r62
+302: add r24 r24 r62
+303: array.get r30 r55 r62
+304: array.set r1 r25 r76
+305: add r25 r25 r62
+306: array.set r1 r25 r30
+307: add r25 r25 r62
+308: array.set r1 r25 r59
+309: add r25 r25 r62
+310: array.set r1 r25 r59
+311: add r25 r25 r62
+312: add r24 r24 r62
+313: jump 446
+314: eq r47 r18 r62
+315: branch r47 316 567
+316: array.set r1 r25 r76
+317: add r25 r25 r62
+318: array.set r1 r25 r36
+319: add r25 r25 r62
+320: array.set r1 r25 r59
+321: add r25 r25 r62
+322: array.set r1 r25 r59
+323: add r25 r25 r62
+324: add r24 r24 r62
+325: jump 446
+326: add r35 r35 r62
+327: array.set r1 r25 r62
+328: add r25 r25 r62
+329: array.set r1 r25 r80
+330: add r25 r25 r62
+331: array.set r1 r25 r35
+332: add r25 r25 r62
+333: array.set r1 r25 r59
+334: add r25 r25 r62
+335: add r24 r24 r62
+336: array.get r30 r55 r63
+337: array.set r1 r25 r76
+338: add r25 r25 r62
+339: array.set r1 r25 r30
+340: add r25 r25 r62
+341: array.set r1 r25 r59
+342: add r25 r25 r62
+343: array.set r1 r25 r59
+344: add r25 r25 r62
+345: add r24 r24 r62
+346: jump 446
+347: eq r47 r18 r63
+348: branch r47 349 567
+349: array.set r1 r25 r76
+350: add r25 r25 r62
+351: array.set r1 r25 r37
+352: add r25 r25 r62
+353: array.set r1 r25 r59
+354: add r25 r25 r62
+355: array.set r1 r25 r59
+356: add r25 r25 r62
+357: add r24 r24 r62
+358: jump 446
+359: eq r47 r26 r76
+360: branch r47 361 368
+361: ge r47 r27 r59
+362: branch r47 363 567
+363: lt r47 r27 r10
+364: branch r47 365 567
+365: add r30 r21 r27
+366: array.get r27 r56 r30
+367: jump 437
+368: ge r47 r27 r59
+369: branch r47 370 567
+370: lt r47 r27 r9
+371: branch r47 372 567
+372: lt r47 r27 r65
+373: branch r47 376 374
+374: sub r27 r27 r65
+375: add r27 r27 r22
+376: eq r47 r26 r62
+377: eq r48 r26 r63
+378: or r47 r47 r48
+379: branch r47 437 380
+380: eq r47 r26 r81
+381: branch r47 382 395
+382: ge r47 r28 r59
+383: branch r47 384 567
+384: lt r47 r28 r10
+385: branch r47 386 567
+386: add r30 r21 r28
+387: array.get r28 r56 r30
+388: ge r47 r29 r59
+389: branch r47 390 567
+390: lt r47 r29 r10
+391: branch r47 392 567
+392: add r30 r21 r29
+393: array.get r29 r56 r30
+394: jump 437
+395: ge r47 r28 r59
+396: branch r47 397 567
+397: lt r47 r28 r9
+398: branch r47 399 567
+399: lt r47 r28 r65
+400: branch r47 403 401
+401: sub r28 r28 r65
+402: add r28 r28 r22
+403: eq r47 r26 r64
+404: branch r47 437 405
+405: eq r47 r26 r82
+406: branch r47 437 407
+407: eq r47 r26 r83
+408: branch r47 437 409
+409: eq r47 r26 r84
+410: branch r47 437 411
+411: eq r47 r26 r85
+412: branch r47 437 413
+413: eq r47 r26 r80
+414: branch r47 437 415
+415: eq r47 r26 r72
+416: branch r47 437 417
+417: eq r47 r26 r75
+418: branch r47 437 419
+419: eq r47 r26 r79
+420: branch r47 437 421
+421: eq r47 r26 r71
+422: branch r47 437 423
+423: eq r47 r26 r65
+424: branch r47 437 425
+425: eq r47 r26 r86
+426: branch r47 437 427
+427: eq r47 r26 r67
+428: branch r47 437 429
+429: ge r47 r29 r59
+430: branch r47 431 567
+431: lt r47 r29 r9
+432: branch r47 433 567
+433: lt r47 r29 r65
+434: branch r47 437 435
+435: sub r29 r29 r65
+436: add r29 r29 r22
+437: array.set r1 r25 r26
+438: add r25 r25 r62
+439: array.set r1 r25 r27
+440: add r25 r25 r62
+441: array.set r1 r25 r28
+442: add r25 r25 r62
+443: array.set r1 r25 r29
+444: add r25 r25 r62
+445: add r24 r24 r62
+446: add r14 r14 r62
+447: jump 259
+448: add r18 r18 r62
+449: jump 249
+450: eq r47 r24 r36
+451: branch r47 452 567
+452: copy r16 r59
+453: lt r47 r16 r34
+454: branch r47 455 487
+455: add r30 r16 r62
+456: array.set r1 r25 r62
+457: add r25 r25 r62
+458: array.set r1 r25 r44
+459: add r25 r25 r62
+460: array.set r1 r25 r30
+461: add r25 r25 r62
+462: array.set r1 r25 r59
+463: add r25 r25 r62
+464: add r24 r24 r62
+465: array.set r1 r25 r87
+466: add r25 r25 r62
+467: array.set r1 r25 r45
+468: add r25 r25 r62
+469: array.set r1 r25 r78
+470: add r25 r25 r62
+471: array.set r1 r25 r44
+472: add r25 r25 r62
+473: add r24 r24 r62
+474: array.get r30 r57 r16
+475: add r31 r24 r62
+476: array.set r1 r25 r81
+477: add r25 r25 r62
+478: array.set r1 r25 r45
+479: add r25 r25 r62
+480: array.set r1 r25 r30
+481: add r25 r25 r62
+482: array.set r1 r25 r31
+483: add r25 r25 r62
+484: add r24 r24 r62
+485: add r16 r16 r62
+486: jump 453
+487: array.set r1 r25 r62
+488: add r25 r25 r62
+489: array.set r1 r25 r44
+490: add r25 r25 r62
+491: array.set r1 r25 r88
+492: add r25 r25 r62
+493: array.set r1 r25 r59
+494: add r25 r25 r62
+495: add r24 r24 r62
+496: array.set r1 r25 r59
+497: add r25 r25 r62
+498: array.set r1 r25 r44
+499: add r25 r25 r62
+500: array.set r1 r25 r59
+501: add r25 r25 r62
+502: array.set r1 r25 r59
+503: add r25 r25 r62
+504: add r24 r24 r62
+505: eq r47 r24 r37
+506: branch r47 507 567
+507: copy r16 r59
+508: lt r47 r16 r35
+509: branch r47 510 542
+510: add r30 r16 r62
+511: array.set r1 r25 r62
+512: add r25 r25 r62
+513: array.set r1 r25 r44
+514: add r25 r25 r62
+515: array.set r1 r25 r30
+516: add r25 r25 r62
+517: array.set r1 r25 r59
+518: add r25 r25 r62
+519: add r24 r24 r62
+520: array.set r1 r25 r87
+521: add r25 r25 r62
+522: array.set r1 r25 r45
+523: add r25 r25 r62
+524: array.set r1 r25 r80
+525: add r25 r25 r62
+526: array.set r1 r25 r44
+527: add r25 r25 r62
+528: add r24 r24 r62
+529: array.get r30 r58 r16
+530: add r31 r24 r62
+531: array.set r1 r25 r81
+532: add r25 r25 r62
+533: array.set r1 r25 r45
+534: add r25 r25 r62
+535: array.set r1 r25 r30
+536: add r25 r25 r62
+537: array.set r1 r25 r31
+538: add r25 r25 r62
+539: add r24 r24 r62
+540: add r16 r16 r62
+541: jump 508
+542: array.set r1 r25 r62
+543: add r25 r25 r62
+544: array.set r1 r25 r44
+545: add r25 r25 r62
+546: array.set r1 r25 r88
+547: add r25 r25 r62
+548: array.set r1 r25 r59
+549: add r25 r25 r62
+550: add r24 r24 r62
+551: array.set r1 r25 r59
+552: add r25 r25 r62
+553: array.set r1 r25 r44
+554: add r25 r25 r62
+555: array.set r1 r25 r59
+556: add r25 r25 r62
+557: array.set r1 r25 r59
+558: add r25 r25 r62
+559: add r24 r24 r62
+560: eq r47 r24 r13
+561: branch r47 562 567
+562: eq r47 r25 r43
+563: branch r47 564 567
+564: copy r2 r59
+565: copy r3 r59
+566: halt r3
+567: copy r2 r6
+568: copy r3 r62
+569: halt r3

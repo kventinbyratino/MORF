@@ -1,0 +1,268 @@
+{
+  "schema": "morf.native_speed_negative.v1",
+  "tests": [
+    {
+      "case": "unsupported_operation",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 2172226,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "planner_extra_section",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 953671,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "speed_missing_plan",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 833973,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "speed_bad_plan_magic",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 509053,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "speed_fourth_section",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 534950,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "emitter_compiler_mode_-1",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 589687,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "emitter_compiler_mode_2",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 856995,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "emitter_compiler_mode_3",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 878972,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "emitter_compiler_mode_4",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 1114845,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "emitter_nonzero_helper_0",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 2415126,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "emitter_nonzero_helper_1",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 1156893,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "emitter_nonzero_helper_2",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 859507,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "emitter_nonzero_helper_3",
+      "module": "native_inputs",
+      "reply": "ERR -8 0",
+      "wall_ns": 766462,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "packager_compiler_mode_-1",
+      "module": "engine_elf",
+      "reply": "ERR -8 4507",
+      "wall_ns": 11888619,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "packager_compiler_mode_2",
+      "module": "engine_elf",
+      "reply": "ERR -8 4507",
+      "wall_ns": 14113479,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "packager_compiler_mode_3",
+      "module": "engine_elf",
+      "reply": "ERR -8 4507",
+      "wall_ns": 10161835,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "packager_compiler_mode_4",
+      "module": "engine_elf",
+      "reply": "ERR -8 4507",
+      "wall_ns": 10219100,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "lowering_invalid_plan_width",
+      "module": "native_lowering",
+      "reply": "ERR -8 0",
+      "wall_ns": 11209107,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "planner_invalid_analysis_leader",
+      "module": "native_optimizer",
+      "reply": "ERR -8 674",
+      "wall_ns": 7159738,
+      "rejected": true,
+      "output_created": false
+    },
+    {
+      "case": "planner_v2_system_opcode",
+      "module": "native_optimizer",
+      "reply": "ERR -8 130",
+      "wall_ns": 1494692,
+      "rejected": true,
+      "output_created": false
+    }
+  ],
+  "all_rejected": true,
+  "commands": [
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/unsupported_operation.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/unsupported_operation.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 2172226
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/planner_extra_section.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/planner_extra_section.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 953671
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/speed_missing_plan.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/speed_missing_plan.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 833973
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/speed_bad_plan_magic.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/speed_bad_plan_magic.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 509053
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/speed_fourth_section.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/speed_fourth_section.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 534950
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_compiler_mode_-1.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_compiler_mode_-1.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 589687
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_compiler_mode_2.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_compiler_mode_2.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 856995
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_compiler_mode_3.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_compiler_mode_3.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 878972
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_compiler_mode_4.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_compiler_mode_4.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 1114845
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_nonzero_helper_0.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_nonzero_helper_0.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 2415126
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_nonzero_helper_1.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_nonzero_helper_1.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 1156893
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_nonzero_helper_2.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_nonzero_helper_2.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 859507
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_nonzero_helper_3.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/emitter_nonzero_helper_3.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 766462
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/engine_elf.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/packager_compiler_mode_-1.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/packager_compiler_mode_-1.output.i64",
+      "reply": "ERR -8 4507",
+      "wall_ns": 11888619
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/engine_elf.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/packager_compiler_mode_2.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/packager_compiler_mode_2.output.i64",
+      "reply": "ERR -8 4507",
+      "wall_ns": 14113479
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/engine_elf.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/packager_compiler_mode_3.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/packager_compiler_mode_3.output.i64",
+      "reply": "ERR -8 4507",
+      "wall_ns": 10161835
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/engine_elf.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/packager_compiler_mode_4.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/packager_compiler_mode_4.output.i64",
+      "reply": "ERR -8 4507",
+      "wall_ns": 10219100
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_lowering.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/lowering_invalid_plan_width.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/lowering_invalid_plan_width.output.i64",
+      "reply": "ERR -8 0",
+      "wall_ns": 11209107
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_optimizer.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/planner_invalid_analysis_leader.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/planner_invalid_analysis_leader.output.i64",
+      "reply": "ERR -8 674",
+      "wall_ns": 7159738
+    },
+    {
+      "command": "run /workspace/scratch/fa61a6937fc3/morf/selfhost/morf_only/modules/native_optimizer.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/planner_v2_system_opcode.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/native-priority-v1/profile/validation/planner_v2_system_opcode.output.i64",
+      "reply": "ERR -8 130",
+      "wall_ns": 1494692
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "morf.primary-development-runtime.v1",
+  "platform": "linux-x86_64",
+  "entrypoint": "bin/morf",
+  "executable": "bin/morf-engine",
+  "executable_sha256": "1c3cab98eff475abe5e96ff04859a36f101b5b452fee338e3febed5ae7beff31",
+  "kernel_ir": "selfhost/morf_only/kernel.ir.i64",
+  "kernel_ir_sha256": "8de3ea3f2c09aa1d73493e2cc35511a3103c9f56e8724ae76b6d9264c17d7bd7",
+  "module_directory": "selfhost/morf_only/modules",
+  "recommended_optimizer": "selfhost/morf_only/modules/optimizer-evolved.ir.i64",
+  "canonical_optimizer": "selfhost/morf_only/modules/optimizer.ir.i64",
+  "activation": "Explicit owner command; no module is activated implicitly by this manifest.",
+  "startup": "Direct static ELF. No Rust, Python, Node or external compiler fallback.",
+  "runtime_implementation": "MORF loader, VM, parser, linker, compiler, artifact writer and Evolution coordinator",
+  "autonomous_policy": "No automatic work on startup. One explicit evolve command permits exactly three attempts, then stops; further evolve commands in that process are rejected.",
+  "completed_run": "verification/morf-only/live-v3/result.json",
+  "completed_attempts": 3,
+  "completed_accepted_changes": 3,
+  "mutable_component": "Active optimizer IR, replaced in the same process after owner-case validation",
+  "immutable_trust_root": "Native loader, VM and Evolution coordinator remain fixed within a process",
+  "integration_boundary": "The standalone entrypoint runs independently of the Rust SDK.",
+  "evidence": [
+    "verification/morf-only/source/result.txt",
+    "verification/morf-only/native-seed/result.json",
+    "verification/morf-only/live-v3/result.json",
+    "verification/native-priority-v1/semantic/results-v1.json",
+    "verification/native-priority-v1/performance-v1/results.json"
+  ],
+  "native_compiler": {
+    "entrypoint": "bin/morf-native",
+    "invocation": "compile SOURCE.morf.txt NEW_OUTPUT_DIRECTORY [speed|none]",
+    "default_mode": "speed",
+    "supported_modes": [
+      "none",
+      "speed"
+    ],
+    "output": "NEW_OUTPUT_DIRECTORY/program.elf",
+    "executes_output": false,
+    "planner": "selfhost/morf_only/modules/native_optimizer.ir.i64",
+    "implementation": "MORF parser, analysis, planner, lowering, emitter and ELF packager; Bash transports files and length envelopes",
+    "scope": "Linux x86-64 standalone full images, compiler modes 0/1, zero helper addresses",
+    "guide": "selfhost/morf_only/native_speed.md",
+    "evidence": "docs/NATIVE_PRIORITY_V1_RESULTS.md"
+  }
+}

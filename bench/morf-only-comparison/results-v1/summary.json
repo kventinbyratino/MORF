@@ -1,0 +1,200 @@
+[
+  {
+    "engine": "c",
+    "kind": "array",
+    "n": 1048576,
+    "samples": 21,
+    "kernel_ns": {
+      "median": 4482888,
+      "min": 4231418,
+      "max": 6006839
+    },
+    "spawn_to_output_ns": {
+      "median": 5674857,
+      "min": 5321334,
+      "max": 7171728
+    },
+    "VmHWM_bytes": {
+      "median": 8781824,
+      "min": 8781824,
+      "max": 8781824
+    },
+    "VmRSS_bytes": {
+      "median": 561152,
+      "min": 561152,
+      "max": 565248
+    }
+  },
+  {
+    "engine": "c",
+    "kind": "scalar",
+    "n": 1048576,
+    "samples": 21,
+    "kernel_ns": {
+      "median": 5261223,
+      "min": 4876552,
+      "max": 13488875
+    },
+    "spawn_to_output_ns": {
+      "median": 6127832,
+      "min": 5656790,
+      "max": 14243424
+    },
+    "VmHWM_bytes": {
+      "median": 552960,
+      "min": 552960,
+      "max": 557056
+    },
+    "VmRSS_bytes": {
+      "median": 552960,
+      "min": 552960,
+      "max": 557056
+    }
+  },
+  {
+    "engine": "morf_native",
+    "kind": "array",
+    "n": 1048576,
+    "samples": 21,
+    "kernel_ns": {
+      "median": 12488515,
+      "min": 11861537,
+      "max": 16706873
+    },
+    "spawn_to_output_ns": {
+      "median": 12997564,
+      "min": 12350255,
+      "max": 17269663
+    },
+    "VmHWM_bytes": {
+      "median": 8388608,
+      "min": 8388608,
+      "max": 8388608
+    },
+    "VmRSS_bytes": {
+      "median": 110592,
+      "min": 106496,
+      "max": 114688
+    }
+  },
+  {
+    "engine": "morf_native",
+    "kind": "scalar",
+    "n": 1048576,
+    "samples": 21,
+    "kernel_ns": {
+      "median": 5956223,
+      "min": 5667106,
+      "max": 6767297
+    },
+    "spawn_to_output_ns": {
+      "median": 6179820,
+      "min": 5875921,
+      "max": 7100559
+    },
+    "VmHWM_bytes": {
+      "median": 106496,
+      "min": 102400,
+      "max": 110592
+    },
+    "VmRSS_bytes": {
+      "median": 106496,
+      "min": 102400,
+      "max": 110592
+    }
+  },
+  {
+    "engine": "morf_vm",
+    "kind": "array",
+    "n": 1048576,
+    "samples": 3,
+    "request_ns": {
+      "median": 7132205037,
+      "min": 7105808198,
+      "max": 7406606178
+    },
+    "VmHWM_bytes": {
+      "median": 11988992,
+      "min": 11988992,
+      "max": 11988992
+    },
+    "VmRSS_bytes": {
+      "median": 3833856,
+      "min": 3833856,
+      "max": 3833856
+    }
+  },
+  {
+    "engine": "morf_vm",
+    "kind": "scalar",
+    "n": 1048576,
+    "samples": 3,
+    "request_ns": {
+      "median": 2538382258,
+      "min": 2496141037,
+      "max": 2556824587
+    },
+    "VmHWM_bytes": {
+      "median": 3833856,
+      "min": 3833856,
+      "max": 3833856
+    },
+    "VmRSS_bytes": {
+      "median": 3833856,
+      "min": 3833856,
+      "max": 3833856
+    }
+  },
+  {
+    "engine": "rust",
+    "kind": "array",
+    "n": 1048576,
+    "samples": 21,
+    "kernel_ns": {
+      "median": 3741860,
+      "min": 3432312,
+      "max": 7523660
+    },
+    "spawn_to_output_ns": {
+      "median": 5217928,
+      "min": 4807028,
+      "max": 11048753
+    },
+    "VmHWM_bytes": {
+      "median": 9474048,
+      "min": 9465856,
+      "max": 9506816
+    },
+    "VmRSS_bytes": {
+      "median": 1093632,
+      "min": 1081344,
+      "max": 1126400
+    }
+  },
+  {
+    "engine": "rust",
+    "kind": "scalar",
+    "n": 1048576,
+    "samples": 21,
+    "kernel_ns": {
+      "median": 4451070,
+      "min": 4247302,
+      "max": 5641007
+    },
+    "spawn_to_output_ns": {
+      "median": 5630090,
+      "min": 5234693,
+      "max": 6580235
+    },
+    "VmHWM_bytes": {
+      "median": 1089536,
+      "min": 1028096,
+      "max": 1126400
+    },
+    "VmRSS_bytes": {
+      "median": 1089536,
+      "min": 1028096,
+      "max": 1126400
+    }
+  }
+]

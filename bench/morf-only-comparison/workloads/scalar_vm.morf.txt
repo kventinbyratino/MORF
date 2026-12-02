@@ -1,0 +1,52 @@
+morf 2
+reg r0 i64[]
+reg r1 i64[]
+reg r2 i64
+reg r3 i64
+reg r4 i64
+reg r5 i64
+reg r6 i64
+reg r7 i64
+reg r8 i64
+reg r9 i64
+reg r10 i64
+reg r11 i64
+reg r12 i64
+reg r13 i64
+reg r14 i64
+reg r15 i64
+reg r16 bool
+0: const.i64 r8 0
+1: const.i64 r9 1
+2: const.i64 r10 2
+3: const.i64 r11 48271
+4: const.i64 r12 2147483647
+5: const.i64 r13 1048576
+6: const.i64 r14 65535
+7: copy r2 r8
+8: copy r3 r8
+9: array.len r15 r0
+10: eq r16 r15 r10
+11: branch r16 12 32
+12: array.get r4 r0 r8
+13: array.get r5 r0 r9
+14: ge r16 r4 r8
+15: branch r16 16 32
+16: le r16 r4 r13
+17: branch r16 18 32
+18: ge r16 r5 r9
+19: branch r16 20 32
+20: le r16 r5 r14
+21: branch r16 22 32
+22: copy r6 r8
+23: lt r16 r6 r4
+24: branch r16 25 29
+25: mul r5 r5 r11
+26: rem r5 r5 r12
+27: add r6 r6 r9
+28: jump 23
+29: array.new r1 r9
+30: array.set r1 r8 r5
+31: halt r3
+32: copy r3 r9
+33: halt r3

@@ -1,0 +1,23 @@
+{
+  "schema": "morf.only-bootstrap-resumption.v1",
+  "compiler_language": "MORF",
+  "transport": "Bash signed-i64 framing and emitted-byte copying only",
+  "rust_python_node_executed": false,
+  "retained_seed_ir_sha256": "8de3ea3f2c09aa1d73493e2cc35511a3103c9f56e8724ae76b6d9264c17d7bd7",
+  "compiler_ir_sha256": "894569aca7cf2b76021d62fbdd9f8d6614860ce5461919ec02f3d4aee698636c",
+  "trusted_engine_sha256": "395d6b60cb5acc77bdf8e9755db312146677c1346f4550a47ea13a1597fb6ba2",
+  "inherited_partial_elf_sha256": "93d03a74558799eb8bdd7c0bbb9fa502758f913696910446dd417dfa477acd0f",
+  "completed_elf_sha256": "1c3cab98eff475abe5e96ff04859a36f101b5b452fee338e3febed5ae7beff31",
+  "registers":                   915,
+  "instructions":                 10114,
+  "first_resumed_pc": 7232,
+  "new_batches": 46,
+  "retained_predecessor_batch_reproduced": true,
+  "entire_inherited_prefix_recompiled": false,
+  "elf_segments_checked_before_execution": true,
+  "startup_status_exit_passed": true,
+  "evolution_invoked": false,
+  "canonical_source_regeneration_pending": true,
+  "raw_requests": "requests.i64",
+  "raw_responses": "responses.i64"
+}

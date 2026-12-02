@@ -1,0 +1,15 @@
+parser	MATCH	verification/morf-only/source/parsed/parser.ir.i64	verification/morf-only/source/decoded/parser.ir.i64
+binary_decoder	MATCH	verification/morf-only/source/parsed/binary_decoder.ir.i64	target/morf-only/modules/binary_decoder.ir.i64
+ir_linker	MATCH	verification/morf-only/source/parsed/ir_linker.ir.i64	target/morf-only/modules/ir_linker.ir.i64
+native_inputs	MATCH	verification/morf-only/source/parsed/native_inputs.ir.i64	target/morf-only/modules/native_inputs.ir.i64
+bootstrap_native	MATCH	verification/morf-only/source/parsed/bootstrap_native.ir.i64	selfhost/morf_only/bootstrap_native.ir.i64
+stream_linker	MATCH	verification/morf-only/source/parsed/stream_linker.ir.i64	selfhost/morf_only/stream_linker.ir.i64
+seed_controller	MATCH	verification/morf-only/source/parsed/seed_controller.ir.i64	selfhost/morf_only/seed_controller.ir.i64
+vm	MATCH	verification/morf-only/source/parsed/vm.ir.i64	selfhost/morf_only/vm.ir.i64
+evolution	MATCH	verification/morf-only/source/parsed/evolution.ir.i64	selfhost/live_engine/evolution.ir.i64
+optimizer	MATCH	verification/morf-only/source/parsed/optimizer.ir.i64	verification/morf-only/source/decoded/optimizer.ir.i64
+analysis	MATCH	verification/morf-only/source/parsed/analysis.ir.i64	verification/morf-only/source/decoded/analysis.ir.i64
+native_lowering	MATCH	verification/morf-only/source/parsed/native_lowering.ir.i64	verification/morf-only/source/decoded/native_lowering.ir.i64
+native_emitter	MATCH	verification/morf-only/source/parsed/native_emitter.ir.i64	verification/morf-only/source/decoded/native_emitter.ir.i64
+engine_elf	PARSED_CANONICAL_SOURCE	selfhost/src/engine_elf.morf.txt
+linked_kernel	MATCH	verification/morf-only/source/linked-kernel.ir.i64	target/morf-only/seed.ir.i64

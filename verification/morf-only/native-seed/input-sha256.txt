@@ -1,0 +1,4 @@
+1c3cab98eff475abe5e96ff04859a36f101b5b452fee338e3febed5ae7beff31  target/morf-only/morf-seed
+894569aca7cf2b76021d62fbdd9f8d6614860ce5461919ec02f3d4aee698636c  verification/morf-only/source/parsed/bootstrap_native.ir.i64
+8de3ea3f2c09aa1d73493e2cc35511a3103c9f56e8724ae76b6d9264c17d7bd7  verification/morf-only/source/linked-kernel.ir.i64
+c3ea4729d9a9057c32f588dce2e5fd06a5a5864929a3d241b6e27cedf58f26ec  verification/morf-only/source/result.txt

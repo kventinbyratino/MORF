@@ -1,0 +1,7 @@
+{
+  "original_source_revision": "5cf04a4eb8623c578dd244ed2c54ea11a5ef0b1f",
+  "restored_from": "MORF/2026-12-01-completed",
+  "file_count": 150,
+  "engine_sha256": "1c3cab98eff475abe5e96ff04859a36f101b5b452fee338e3febed5ae7beff31",
+  "note": "Source snapshot restored from retained files; original git object database was not in the retained snapshot. Local checkpoint commits are distinct from the original source revision."
+}

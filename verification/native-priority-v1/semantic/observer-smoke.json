@@ -1,0 +1,59 @@
+{
+  "schema": "morf.native_priority.semantic.observer_smoke.v1",
+  "purpose": "validate independent loader and observed ABI only; not candidate acceptance",
+  "fixture": "verification/morf-only/live-v3/native/return23.elf",
+  "fixture_sha256": "630e8999c24598b8959ad5ea2b4f7b69916317d8862189eea990039baac209d7",
+  "observer_source_sha256": "8cefff82fa1c9e6e0bf1900f58209336df48e031c934f0e346a90193ac74f929",
+  "observer_sha256": "7f9b355b56b109386f5cb15b7a38ac1e1af28e47d70ac2f79de59a21bec89217",
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "command": [
+    "gcc",
+    "-O2",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fPIE",
+    "-pie",
+    "verification/native-priority-v1/semantic/observe_elf.c",
+    "-o",
+    "verification/native-priority-v1/semantic/observe_elf"
+  ],
+  "invocation": "timeout 5s observe_elf return23.elf FUEL 0 0",
+  "results": [
+    {
+      "fuel": 2,
+      "result": 23,
+      "fuel_remaining": 0,
+      "executed": 2,
+      "fault_pc": 0,
+      "fault_kind": 0,
+      "arena2": 0,
+      "arena3": 0,
+      "pid": 4
+    },
+    {
+      "fuel": 1,
+      "result": 1,
+      "fuel_remaining": 0,
+      "executed": 1,
+      "fault_pc": 1,
+      "fault_kind": 1,
+      "arena2": 0,
+      "arena3": 0,
+      "pid": 6
+    },
+    {
+      "fuel": 0,
+      "result": 0,
+      "fuel_remaining": 0,
+      "executed": 0,
+      "fault_pc": 0,
+      "fault_kind": 1,
+      "arena2": 0,
+      "arena3": 0,
+      "pid": 7
+    }
+  ],
+  "all_checks_passed": true
+}

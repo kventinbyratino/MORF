@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+/build/
+/.env
+/.env.*
+
+# Original backup delivery metadata.
+/DELIVERY_NATIVE_V1_SHA256SUMS
+/MORF_NATIVE_PRIORITY_V1_DELIVERY.json
+/verification/native-priority-v1/profile/IMPORT_PROVENANCE.json

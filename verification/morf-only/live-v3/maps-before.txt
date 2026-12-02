@@ -1,0 +1,7 @@
+00400000-008f2000 r-xp 00000000 fe:10 210724                             /workspace/scratch/fa61a6937fc3/morf/target/morf-only/morf-seed
+20000000-20081000 rw-p 004f2000 fe:10 210724                             /workspace/scratch/fa61a6937fc3/morf/target/morf-only/morf-seed
+20081000-21000000 rw-p 00000000 00:00 0 
+7f69e5037000-7f69e503b000 r--p 00000000 00:00 0                          [vvar]
+7f69e503b000-7f69e503d000 r--p 00000000 00:00 0                          [vvar_vclock]
+7f69e503d000-7f69e503f000 r-xp 00000000 00:00 0                          [vdso]
+7fff1de8c000-7fff1deae000 rw-p 00000000 00:00 0                          [stack]

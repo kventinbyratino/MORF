@@ -1,0 +1,11 @@
+{
+  "schema": "morf.native_priority.semantic.mode0_compat.v1",
+  "old_file": "bench/morf-only-comparison/build/morf/scalar/scalar.elf",
+  "new_file": "verification/native-priority-v1/semantic/mode0-compat/program.elf",
+  "old_sha256": "d90d012f85da3e01f07704deea23a4d472cc5f781b85bc516345cf05becee8ce",
+  "new_sha256": "d90d012f85da3e01f07704deea23a4d472cc5f781b85bc516345cf05becee8ce",
+  "bytes": 544784,
+  "exact_bytes_equal": true,
+  "cmp_exit": 0,
+  "source_fixture_sha256": "199f67a912fde646daa47e715d4aac61a4701c87c20e69c3d4021500d700b9fc"
+}

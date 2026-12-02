@@ -1,0 +1,494 @@
+morf 3
+reg r0 i64[]
+reg r1 i64[]
+reg r2 i64
+reg r3 i64
+reg r4 i64
+reg r5 i64
+reg r6 i64
+reg r7 i64
+reg r8 i64
+reg r9 i64
+reg r10 i64
+reg r11 i64
+reg r12 i64
+reg r13 i64
+reg r14 i64
+reg r15 i64
+reg r16 i64
+reg r17 i64
+reg r18 i64
+reg r19 i64
+reg r20 i64
+reg r21 i64
+reg r22 i64
+reg r23 i64
+reg r24 i64
+reg r25 bool
+reg r26 i64
+reg r27 i64
+reg r28 i64
+reg r29 i64
+reg r30 i64
+reg r31 i64
+reg r32 i64
+reg r33 i64
+reg r34 i64
+reg r35 i64
+reg r36 i64
+reg r37 i64
+reg r38 i64
+reg r39 i64
+reg r40 i64
+reg r41 i64
+reg r42 i64
+reg r43 i64
+reg r44 i64
+reg r45 i64
+reg r46 i64
+reg r47 i64
+reg r48 i64
+reg r49 i64
+reg r50 i64
+reg r51 i64
+reg r52 i64
+reg r53 i64
+reg r54 i64
+reg r55 i64
+0: const.i64 r26 0
+1: const.i64 r27 7
+2: const.i64 r28 1297044115
+3: const.i64 r29 1
+4: const.i64 r30 2
+5: const.i64 r31 3
+6: const.i64 r32 4
+7: const.i64 r33 5
+8: const.i64 r34 6
+9: const.i64 r35 1297044038
+10: const.i64 r36 1297044051
+11: const.i64 r37 11
+12: const.i64 r38 1297044060
+13: const.i64 r39 4194304
+14: const.i64 r40 28
+15: const.i64 r41 1297044061
+16: const.i64 r42 13
+17: const.i64 r43 12
+18: const.i64 r44 9
+19: const.i64 r45 1297044056
+20: const.i64 r46 8
+21: const.i64 r47 65536
+22: const.i64 r48 1297044100
+23: const.i64 r49 36
+24: const.i64 r50 1297044112
+25: const.i64 r51 32
+26: const.i64 r52 1297044116
+27: jump 381
+28: copy r3 r26
+29: array.len r4 r0
+30: ge r25 r4 r27
+31: branch r25 32 379
+32: array.get r21 r0 r26
+33: eq r25 r21 r28
+34: branch r25 35 379
+35: array.get r21 r0 r29
+36: eq r25 r21 r29
+37: branch r25 38 379
+38: array.get r5 r0 r30
+39: copy r6 r27
+40: array.get r14 r0 r31
+41: ge r25 r14 r26
+42: branch r25 43 379
+43: le r25 r14 r4
+44: branch r25 45 379
+45: copy r10 r6
+46: add r6 r6 r14
+47: le r25 r6 r4
+48: branch r25 49 379
+49: array.get r15 r0 r32
+50: ge r25 r15 r26
+51: branch r25 52 379
+52: le r25 r15 r4
+53: branch r25 54 379
+54: copy r11 r6
+55: add r6 r6 r15
+56: le r25 r6 r4
+57: branch r25 58 379
+58: array.get r16 r0 r33
+59: ge r25 r16 r26
+60: branch r25 61 379
+61: le r25 r16 r4
+62: branch r25 63 379
+63: copy r12 r6
+64: add r6 r6 r16
+65: le r25 r6 r4
+66: branch r25 67 379
+67: array.get r17 r0 r34
+68: ge r25 r17 r26
+69: branch r25 70 379
+70: le r25 r17 r4
+71: branch r25 72 379
+72: copy r13 r6
+73: add r6 r6 r17
+74: le r25 r6 r4
+75: branch r25 76 379
+76: eq r25 r6 r4
+77: branch r25 78 379
+78: eq r25 r5 r26
+79: branch r25 89 80
+80: eq r25 r5 r29
+81: branch r25 148 82
+82: eq r25 r5 r30
+83: branch r25 214 84
+84: eq r25 r5 r31
+85: branch r25 284 86
+86: eq r25 r5 r32
+87: branch r25 346 88
+88: jump 386
+89: eq r25 r16 r26
+90: branch r25 91 379
+91: eq r25 r17 r26
+92: branch r25 93 379
+93: ge r25 r14 r32
+94: branch r25 95 379
+95: ge r25 r15 r33
+96: branch r25 97 379
+97: array.get r21 r0 r10
+98: eq r25 r21 r35
+99: branch r25 100 379
+100: array.get r21 r0 r11
+101: eq r25 r21 r36
+102: branch r25 103 379
+103: add r19 r14 r15
+104: jump 396
+105: array.new r1 r19
+106: copy r9 r26
+107: array.set r1 r9 r38
+108: add r9 r9 r29
+109: array.set r1 r9 r29
+110: add r9 r9 r29
+111: array.set r1 r9 r53
+112: add r9 r9 r29
+113: array.set r1 r9 r39
+114: add r9 r9 r29
+115: array.set r1 r9 r14
+116: add r9 r9 r29
+117: array.set r1 r9 r15
+118: add r9 r9 r29
+119: array.set r1 r9 r16
+120: add r9 r9 r29
+121: array.set r1 r9 r26
+122: add r9 r9 r29
+123: array.set r1 r9 r26
+124: add r9 r9 r29
+125: array.set r1 r9 r26
+126: add r9 r9 r29
+127: array.set r1 r9 r26
+128: add r9 r9 r29
+129: copy r8 r26
+130: lt r25 r8 r14
+131: branch r25 132 138
+132: add r6 r10 r8
+133: array.get r21 r0 r6
+134: array.set r1 r9 r21
+135: add r9 r9 r29
+136: add r8 r8 r29
+137: jump 130
+138: copy r8 r26
+139: lt r25 r8 r15
+140: branch r25 141 147
+141: add r6 r11 r8
+142: array.get r21 r0 r6
+143: array.set r1 r9 r21
+144: add r9 r9 r29
+145: add r8 r8 r29
+146: jump 139
+147: jump 399
+148: eq r25 r15 r26
+149: branch r25 150 379
+150: eq r25 r16 r26
+151: branch r25 152 379
+152: eq r25 r17 r26
+153: branch r25 154 379
+154: ge r25 r14 r40
+155: branch r25 156 379
+156: array.get r21 r0 r10
+157: eq r25 r21 r41
+158: branch r25 159 379
+159: add r20 r10 r29
+160: array.get r21 r0 r20
+161: eq r25 r21 r29
+162: branch r25 163 379
+163: add r20 r10 r30
+164: array.get r21 r0 r20
+165: eq r25 r21 r26
+166: branch r25 167 408
+167: add r20 r10 r34
+168: array.get r21 r0 r20
+169: eq r25 r21 r29
+170: branch r25 171 379
+171: add r20 r10 r42
+172: array.get r21 r0 r20
+173: eq r25 r21 r14
+174: branch r25 175 379
+175: add r20 r10 r43
+176: array.get r23 r0 r20
+177: ge r25 r23 r40
+178: branch r25 179 379
+179: sub r7 r14 r23
+180: ge r25 r7 r44
+181: branch r25 182 379
+182: add r23 r23 r10
+183: array.get r21 r0 r23
+184: eq r25 r21 r45
+185: branch r25 186 379
+186: add r20 r23 r33
+187: array.get r21 r0 r20
+188: eq r25 r21 r26
+189: branch r25 190 379
+190: add r20 r23 r34
+191: array.get r21 r0 r20
+192: eq r25 r21 r26
+193: branch r25 194 379
+194: add r20 r23 r27
+195: array.get r21 r0 r20
+196: eq r25 r21 r26
+197: branch r25 198 379
+198: add r20 r23 r46
+199: array.get r21 r0 r20
+200: eq r25 r21 r26
+201: branch r25 202 379
+202: array.new r1 r7
+203: copy r9 r26
+204: copy r8 r26
+205: lt r25 r8 r7
+206: branch r25 207 213
+207: add r6 r23 r8
+208: array.get r21 r0 r6
+209: array.set r1 r9 r21
+210: add r9 r9 r29
+211: add r8 r8 r29
+212: jump 205
+213: jump 376
+214: ge r25 r14 r32
+215: branch r25 216 379
+216: array.get r21 r0 r10
+217: eq r25 r21 r35
+218: branch r25 219 379
+219: add r20 r10 r30
+220: array.get r18 r0 r20
+221: ge r25 r18 r31
+222: branch r25 223 379
+223: le r25 r18 r47
+224: branch r25 225 379
+225: add r20 r18 r32
+226: le r25 r20 r14
+227: branch r25 228 379
+228: add r19 r18 r15
+229: add r19 r19 r16
+230: add r19 r19 r17
+231: add r19 r19 r34
+232: array.new r1 r19
+233: copy r9 r26
+234: array.set r1 r9 r48
+235: add r9 r9 r29
+236: array.set r1 r9 r29
+237: add r9 r9 r29
+238: array.set r1 r9 r18
+239: add r9 r9 r29
+240: array.set r1 r9 r15
+241: add r9 r9 r29
+242: array.set r1 r9 r16
+243: add r9 r9 r29
+244: array.set r1 r9 r17
+245: add r9 r9 r29
+246: add r23 r10 r32
+247: copy r8 r26
+248: lt r25 r8 r18
+249: branch r25 250 256
+250: add r6 r23 r8
+251: array.get r21 r0 r6
+252: array.set r1 r9 r21
+253: add r9 r9 r29
+254: add r8 r8 r29
+255: jump 248
+256: copy r8 r26
+257: lt r25 r8 r15
+258: branch r25 259 265
+259: add r6 r11 r8
+260: array.get r21 r0 r6
+261: array.set r1 r9 r21
+262: add r9 r9 r29
+263: add r8 r8 r29
+264: jump 257
+265: copy r8 r26
+266: lt r25 r8 r16
+267: branch r25 268 274
+268: add r6 r12 r8
+269: array.get r21 r0 r6
+270: array.set r1 r9 r21
+271: add r9 r9 r29
+272: add r8 r8 r29
+273: jump 266
+274: copy r8 r26
+275: lt r25 r8 r17
+276: branch r25 277 283
+277: add r6 r13 r8
+278: array.get r21 r0 r6
+279: array.set r1 r9 r21
+280: add r9 r9 r29
+281: add r8 r8 r29
+282: jump 275
+283: jump 376
+284: eq r25 r17 r26
+285: branch r25 286 379
+286: ge r25 r14 r49
+287: branch r25 288 379
+288: ge r25 r15 r49
+289: branch r25 290 379
+290: copy r22 r30
+291: eq r25 r16 r26
+292: branch r25 296 293
+293: ge r25 r16 r49
+294: branch r25 295 379
+295: copy r22 r31
+296: add r19 r22 r32
+297: add r19 r19 r14
+298: add r19 r19 r15
+299: add r19 r19 r16
+300: array.new r1 r19
+301: copy r9 r26
+302: array.set r1 r9 r50
+303: add r9 r9 r29
+304: array.set r1 r9 r29
+305: add r9 r9 r29
+306: array.set r1 r9 r22
+307: add r9 r9 r29
+308: array.set r1 r9 r51
+309: add r9 r9 r29
+310: array.set r1 r9 r14
+311: add r9 r9 r29
+312: array.set r1 r9 r15
+313: add r9 r9 r29
+314: eq r25 r22 r31
+315: branch r25 316 318
+316: array.set r1 r9 r16
+317: add r9 r9 r29
+318: copy r8 r26
+319: lt r25 r8 r14
+320: branch r25 321 327
+321: add r6 r10 r8
+322: array.get r21 r0 r6
+323: array.set r1 r9 r21
+324: add r9 r9 r29
+325: add r8 r8 r29
+326: jump 319
+327: copy r8 r26
+328: lt r25 r8 r15
+329: branch r25 330 336
+330: add r6 r11 r8
+331: array.get r21 r0 r6
+332: array.set r1 r9 r21
+333: add r9 r9 r29
+334: add r8 r8 r29
+335: jump 328
+336: copy r8 r26
+337: lt r25 r8 r16
+338: branch r25 339 345
+339: add r6 r12 r8
+340: array.get r21 r0 r6
+341: array.set r1 r9 r21
+342: add r9 r9 r29
+343: add r8 r8 r29
+344: jump 337
+345: jump 376
+346: eq r25 r16 r26
+347: branch r25 348 379
+348: eq r25 r17 r26
+349: branch r25 350 379
+350: eq r25 r14 r15
+351: branch r25 352 379
+352: copy r8 r26
+353: lt r25 r8 r14
+354: branch r25 355 364
+355: add r6 r10 r8
+356: array.get r20 r0 r6
+357: add r6 r11 r8
+358: array.get r21 r0 r6
+359: copy r2 r8
+360: eq r25 r20 r21
+361: branch r25 362 379
+362: add r8 r8 r29
+363: jump 353
+364: array.new r1 r33
+365: copy r9 r26
+366: array.set r1 r9 r52
+367: add r9 r9 r29
+368: array.set r1 r9 r29
+369: add r9 r9 r29
+370: array.set r1 r9 r32
+371: add r9 r9 r29
+372: array.set r1 r9 r14
+373: add r9 r9 r29
+374: array.set r1 r9 r29
+375: add r9 r9 r29
+376: copy r2 r26
+377: copy r3 r26
+378: halt r3
+379: copy r3 r29
+380: halt r3
+381: copy r2 r26
+382: copy r53 r26
+383: const.i64 r54 1297044054
+384: const.i64 r55 1297044053
+385: jump 28
+386: eq r25 r5 r33
+387: branch r25 410 388
+388: eq r25 r5 r34
+389: branch r25 390 379
+390: copy r53 r29
+391: ge r25 r16 r33
+392: branch r25 393 379
+393: array.get r21 r0 r12
+394: eq r25 r21 r55
+395: branch r25 91 379
+396: add r19 r19 r16
+397: add r19 r19 r37
+398: jump 105
+399: copy r8 r26
+400: lt r25 r8 r16
+401: branch r25 402 376
+402: add r6 r12 r8
+403: array.get r21 r0 r6
+404: array.set r1 r9 r21
+405: add r9 r9 r29
+406: add r8 r8 r29
+407: jump 400
+408: eq r25 r21 r29
+409: branch r25 167 379
+410: eq r25 r16 r26
+411: branch r25 412 379
+412: eq r25 r17 r26
+413: branch r25 414 379
+414: ge r25 r14 r32
+415: branch r25 416 379
+416: ge r25 r15 r33
+417: branch r25 418 379
+418: array.get r21 r0 r10
+419: eq r25 r21 r35
+420: branch r25 421 379
+421: array.get r21 r0 r11
+422: eq r25 r21 r36
+423: branch r25 424 379
+424: add r19 r14 r15
+425: add r19 r19 r32
+426: array.new r1 r19
+427: copy r9 r26
+428: array.set r1 r9 r54
+429: add r9 r9 r29
+430: array.set r1 r9 r29
+431: add r9 r9 r29
+432: array.set r1 r9 r14
+433: add r9 r9 r29
+434: array.set r1 r9 r15
+435: add r9 r9 r29
+436: jump 129

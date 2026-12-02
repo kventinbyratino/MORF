@@ -1,0 +1,31 @@
+morf 3
+reg r0 i64[]
+reg r1 i64
+reg r2 i64
+reg r3 i64
+reg r4 i64
+reg r5 i64
+reg r6 i64
+reg r7 i64
+reg r8 i64
+reg r9 bool
+reg r10 i64
+0: const.i64 r3 537919488
+1: memory.load64 r4 r3
+2: const.i64 r5 8
+3: add r3 r3 r5
+4: memory.load64 r6 r3
+5: const.i64 r7 0
+6: const.i64 r8 1
+7: const.i64 r10 0
+8: lt r9 r7 r4
+9: branch r9 10 14
+10: add r10 r10 r6
+11: add r6 r6 r8
+12: add r7 r7 r8
+13: jump 8
+14: branch r9 15 17
+15: const.i64 r10 -999
+16: jump 17
+17: copy r10 r10
+18: halt r10

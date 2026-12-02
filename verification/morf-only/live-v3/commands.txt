@@ -1,0 +1,20 @@
+status
+activate /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/source/parsed/optimizer.ir.i64
+runb /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/source/parsed/parser.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/control.morf.txt /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/control.ir.i64
+run @active /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/control.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/before.ir.i64
+evolve /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/source/parsed/optimizer.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/existing.ir /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/unused-log.i64
+status
+save /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/optimizer-after.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/evolution.i64
+run @active /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/control.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/after.ir.i64
+evolve /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/source/parsed/optimizer.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/forbidden.ir /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/forbidden-log.i64
+status
+runb /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/source/parsed/parser.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/return23.morf.txt /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/return23.ir.i64
+run /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/source/parsed/analysis.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/return23.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/analysis.i64
+run /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/source/parsed/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/lowering.sections.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/lowering.input.i64
+run /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/source/parsed/native_lowering.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/lowering.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/lowering.i64
+run /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/source/parsed/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/emitter.sections.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/emitter.input.i64
+run /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/source/parsed/native_emitter.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/emitter.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/emitted.i64
+run /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/source/parsed/native_inputs.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/elf.sections.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/elf.input.i64
+runp /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/source/parsed/engine_elf.ir.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/elf.input.i64 /workspace/scratch/fa61a6937fc3/morf/verification/morf-only/live-v3/native/return23.elf
+status
+exit

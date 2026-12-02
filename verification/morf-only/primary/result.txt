@@ -1,0 +1,1 @@
+PASS: primary alias uses verified ELF; persisted evolved optimizer reproduces result; zero new cycles.
