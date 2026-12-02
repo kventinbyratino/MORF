@@ -136,15 +136,20 @@ def compare(name, fuel, x, y, left, right):
     return errors
 
 
+def display_path(path):
+    return str(path.relative_to(ROOT) if path.is_relative_to(ROOT) else path)
+
+
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--observer", type=Path, default=HERE / "observe_elf")
     parser.add_argument("--none-dir", required=True, type=Path)
     parser.add_argument("--speed-dir", required=True, type=Path)
     parser.add_argument("--output", type=Path, default=HERE / "results-v1.json")
     args = parser.parse_args()
     if args.output.exists():
         parser.error("output already exists; preserve previous observations")
-    observer = HERE / "observe_elf"
+    observer = args.observer.resolve()
     profiles = {"none": args.none_dir.resolve(), "speed": args.speed_dir.resolve()}
     binaries = {profile: {name: directory / name / "program.elf" for name in CASES}
                 for profile, directory in profiles.items()}
@@ -161,7 +166,7 @@ def main():
     result = {
         "schema": "morf.native_priority.semantic.results.v1",
         "started_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "profiles": {profile: {name: {"path": str(path.relative_to(ROOT)),
+        "profiles": {profile: {name: {"path": display_path(path),
                                        "sha256": sha(path), "bytes": path.stat().st_size}
                                for name, path in paths.items()}
                      for profile, paths in binaries.items()},
