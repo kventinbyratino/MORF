@@ -27,6 +27,29 @@ trap 'exit 130' INT
 trap 'exit 143' TERM
 python3 -m venv --without-pip "$work/venv"
 python=$work/venv/bin/python
+vm_source=examples/vm-distance.morf.txt
+vm_cases=examples/vm-distance.tsv
+vm_test() { "$python" -B bin/morf-vm-test "$@"; }
+vm_test "$vm_source" "$vm_cases" > "$work/vm-pass.log"
+grep -Fxq 'PASS VM: 4 cases (no ELF)' "$work/vm-pass.log" || fail 'VM reference cases'
+"$python" -I -c 'from pathlib import Path; import sys; s = Path(sys.argv[1]).read_text(); assert s.count("7: sub r5 r6 r5") == 1; Path(sys.argv[2]).write_text(s.replace("7: sub r5 r6 r5", "7: sub r5 r5 r6"))' \
+    "$vm_source" "$work/vm-wrong.morf.txt"
+if vm_test "$work/vm-wrong.morf.txt" "$vm_cases" > "$work/vm-red.log" 2>&1 ||
+    ! grep -Fxq 'FAIL VM: case 2 (x=2, y=7): expected 5, got -5' "$work/vm-red.log"; then
+    fail 'VM should detect wrong result with case diagnostics'
+fi
+printf '9223372036854775808\t0\t0\n' > "$work/vm-bad.tsv"
+if vm_test "$vm_source" "$work/vm-bad.tsv" > "$work/vm-bad.log" 2>&1 ||
+    ! grep -Fxq 'FAIL VM: case 1: signed i64 out of range' "$work/vm-bad.log"; then
+    fail 'VM should reject out-of-range input'
+fi
+printf '%s\n' NOT_A_MORF_PROGRAM > "$work/vm-invalid.morf.txt"
+if vm_test "$work/vm-invalid.morf.txt" "$vm_cases" > "$work/vm-invalid.log" 2>&1 ||
+    ! grep -Fxq 'FAIL VM: parse: ERR -8 0' "$work/vm-invalid.log"; then
+    fail 'VM should reject invalid source'
+fi
+printf 'PASS VM feedback: 4 cases, wrong result, invalid source, invalid input\n'
+
 semantic=verification/native-priority-v1/semantic
 profile=verification/native-priority-v1/profile
 compile() {
