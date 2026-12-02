@@ -34,6 +34,9 @@ def frame(operation, *sections):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path, help="new output directory")
+    parser.add_argument("--build-dir", type=Path,
+                        default=ROOT / "verification/native-priority-v1/build/scalar-speed",
+                        help="directory of a completed scalar speed build")
     args = parser.parse_args()
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=False)
@@ -42,7 +45,7 @@ def main():
         "measurement_transport", ROOT / "bench/morf-only-comparison/run.py")
     transport = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(transport)
-    build = ROOT / "verification/native-priority-v1/build/scalar-speed"
+    build = args.build_dir.resolve()
     ir = read_words(build / "program.ir.i64")
     analysis = read_words(build / "analysis.i64")
     plan = read_words(build / "native-plan.i64")
