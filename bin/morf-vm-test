@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""Run fixed-port MORF smoke tests without producing a native executable."""
+import argparse
+import re
+import struct
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parent.parent
+ASCII_PATH = re.compile(r"[A-Za-z0-9_./-]+", re.ASCII)
+CASE = re.compile(r"(-?[0-9]{1,19})\t(-?[0-9]{1,19})\t(-?[0-9]{1,19})")
+OK = re.compile(r"OK [0-9]+ ([0-9]+)")
+
+
+def read_bounded(path, limit):
+    if path.is_symlink() or not path.is_file():
+        raise ValueError(f"not a regular non-symlink file: {path}")
+    with path.open("rb") as stream:
+        data = stream.read(limit + 1)
+    if len(data) > limit:
+        raise ValueError(f"file too large (limit {limit} bytes): {path}")
+    return data
+
+
+def cases_from(path):
+    data = read_bounded(path, 256 * 64).decode("ascii")
+    lines = data.splitlines()
+    if not 1 <= len(lines) <= 256:
+        raise ValueError("expected 1–256 test cases")
+    for i, line in enumerate(lines, 1):
+        match = CASE.fullmatch(line)
+        if not match:
+            raise ValueError(f"case {i}: expected three tab-separated signed i64 integers")
+        row = tuple(map(int, match.groups()))
+        if any(not -(1 << 63) <= v < (1 << 63) for v in row):
+            raise ValueError(f"case {i}: signed i64 out of range")
+        yield row
+
+
+def session(root, commands, labels):
+    result = subprocess.run(
+        [str(ROOT / "bin/morf-engine")], cwd=root,
+        input="\n".join([*commands, "exit", ""]), capture_output=True,
+        encoding="ascii", timeout=30, check=True,
+    )
+    lines = result.stdout.splitlines()
+    if (result.stderr or len(lines) != len(commands) + 2
+            or not re.fullmatch(r"READY 0 [0-9]+", lines[0])
+            or not re.fullmatch(r"BYE [0-9]+ 0", lines[-1])):
+        raise ValueError("unexpected MORF engine response")
+    for label, reply in zip(labels, lines[1:-1]):
+        match = OK.fullmatch(reply)
+        if not match:
+            raise ValueError(f"{label}: {reply}")
+        yield int(match[1])
+
+
+def run(source, cases_file):
+    cases = list(cases_from(cases_file))
+    data = read_bounded(source, 1 << 20)
+    parser = ROOT / "selfhost/morf_only/modules/parser.ir.i64"
+    if not ASCII_PATH.fullmatch(str(parser)) or len(str(parser)) > 900:
+        raise ValueError("unsupported checkout path for MORF engine")
+    with tempfile.TemporaryDirectory(prefix="morf-vm-") as temp:
+        work = Path(temp)
+        (work / "source.txt").write_bytes(data)
+        for i, (x, y, _) in enumerate(cases, 1):
+            (work / f"in-{i}").write_bytes(struct.pack("<qq", x, y))
+        commands = [f"runb {parser} source.txt program.ir"]
+        commands += [f"run program.ir in-{i} out-{i}" for i in range(1, len(cases) + 1)]
+        labels = ["parse", *(f"case {i}" for i in range(1, len(cases) + 1))]
+        results = session(work, commands, labels)
+        if next(results) == 0:
+            raise ValueError("parse: empty IR")
+        for i, (x, y, expected) in enumerate(cases, 1):
+            count = next(results)
+            if count != 1:
+                raise ValueError(f"case {i}: expected one result word, got {count}")
+            output = read_bounded(work / f"out-{i}", 8)
+            if len(output) != 8:
+                raise ValueError(f"case {i}: malformed result word")
+            actual, = struct.unpack("<q", output)
+            if actual != expected:
+                raise ValueError(f"case {i} (x={x}, y={y}): expected {expected}, got {actual}")
+    print(f"PASS VM: {len(cases)} cases (no ELF)")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("source", type=Path, help="fixed-port MORF text module")
+    parser.add_argument("cases", type=Path, help="tab-separated x, y, expected signed i64 values")
+    args = parser.parse_args()
+    try:
+        run(args.source, args.cases)
+    except (ValueError, OSError, subprocess.SubprocessError) as error:
+        print(f"FAIL VM: {error}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
